@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:11:53+01:00",
+  "updated": "2026-11-30T19:13:44+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -103,8 +103,8 @@
       "tag": "siti",
       "date": "2026-11-30",
       "block": null,
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-11-30T19:13:44+01:00",
       "createdAt": "2026-11-30T18:25:00+01:00",
       "by": "claude",
       "note": ""
