@@ -242,11 +242,11 @@ function renderOggi() {
     statusHtml() + '</div>';
 }
 
-/* Settimana: per ogni giorno la sua lista, poi "prima o poi". */
+/* Settimana: 7 colonne (una per giorno; su telefono una sotto l'altra), poi "prima o poi". */
 function renderSettimana() {
   const T = today();
   const keep = (t) => !t.done || (t.doneAt || '').slice(0, 10) >= addDays(T, -1);
-  let h = '<div class="narrow stack"><h1>la settimana</h1>';
+  let h = '<div class="stack"><h1>la settimana</h1><div class="wcols">';
   for (let i = 0; i < 7; i++) {
     const day = addDays(T, i);
     let rows;
@@ -256,11 +256,11 @@ function renderSettimana() {
     } else {
       rows = state.tasks.filter((t) => t.date === day).sort(byTime).map((t) => rowHtml(t, t.block || ''));
     }
-    h += '<section class="wday"><h2>' + (i === 0 ? 'oggi' : i === 1 ? 'domani' : DOW_LONG[parseYmd(day).getDay()] + ' ' + parseYmd(day).getDate()) + '</h2>' +
+    h += '<section class="wday' + (i === 0 ? ' today' : '') + '"><h2>' + dayShort(day) + (i === 0 ? ' · oggi' : '') + '</h2>' +
       (rows.length ? '<ul class="rows">' + rows.join('') + '</ul>' : '<p class="nothing">niente</p>') + '</section>';
   }
   const later = state.tasks.filter((t) => !t.date && keep(t));
-  h += '<section class="wday"><h2>prima o poi</h2>' + (later.length ? '<ul class="rows">' + later.map((t) => rowHtml(t, '')).join('') + '</ul>' : '<p class="nothing">niente</p>') + '</section>';
+  h += '</div><section class="wday narrow" style="margin:0"><h2>prima o poi</h2>' + (later.length ? '<ul class="rows">' + later.map((t) => rowHtml(t, '')).join('') + '</ul>' : '<p class="nothing">niente</p>') + '</section>';
   return h + statusHtml() + '</div>';
 }
 
