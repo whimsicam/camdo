@@ -17,7 +17,7 @@
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--ink); }
+html, body { margin: 0; background: var(--bg); color: var(--ink); max-width: 100%; overflow-x: hidden; overflow-x: clip; }
 body {
   font-family: 'DM Mono', ui-monospace, Menlo, Consolas, monospace;
   font-size: 15px; line-height: 1.4;
@@ -126,12 +126,15 @@ h2 { margin: 0; font-size: 15px; font-weight: 400; letter-spacing: .06em; }
 /* impostazioni */
 .form { display: flex; flex-direction: column; gap: 18px; }
 .field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
-.field input, .field select { height: 44px; padding: 0 10px; background: transparent; border: 1px solid var(--line); border-radius: 4px; font-size: 15px; }
+.field input, .field select { width: 100%; height: 44px; padding: 0 10px; background: transparent; border: 1px solid var(--line); border-radius: 4px; font-size: 16px; }
 .btn { align-self: flex-start; height: 44px; padding: 0 18px; background: var(--ink); color: var(--bg); border: 0; border-radius: 4px; cursor: pointer; }
 .btn.ghost { background: none; color: var(--ink); border: 1px solid var(--ink); }
 
 /* telefono */
 @media (max-width: 700px) {
+  /* pagina fissa: solo scorrimento in verticale (lo zoom con due dita resta) */
+  html, body { touch-action: pan-y pinch-zoom; overscroll-behavior-x: none; }
+  .title, .block-head span, .note, .status, h1 { overflow-wrap: anywhere; }
   .nav-top { display: none; }
   .top { padding-left: 22px; padding-right: 10px; }
   .nav-bottom {

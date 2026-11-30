@@ -229,7 +229,9 @@ function renderOggi() {
   h += '<section aria-label="La giornata" class="blocks">';
   for (const g of m.groups) {
     const past = toMin(g.b.end) <= m.nm, now = !past && toMin(g.b.start) <= m.nm;
-    h += '<div><p class="block-head' + (past ? ' past' : '') + (now ? ' now' : '') + '"><span class="t">' + esc(g.b.start) + '–' + esc(g.b.end) + '</span><span>' + esc(g.b.title) + '</span>' + (now ? '<span class="now-l">· adesso</span>' : '') + '</p>';
+    // blocco che è esso stesso la cosa da fare (stesso nome): il titolo si scrive una volta sola
+    const same = g.tasks.length === 1 && g.tasks[0].title.toLowerCase() === g.b.title.toLowerCase();
+    h += '<div><p class="block-head' + (past ? ' past' : '') + (now ? ' now' : '') + '"><span class="t">' + esc(g.b.start) + '–' + esc(g.b.end) + '</span><span>' + (same ? '' : esc(g.b.title)) + (now ? ' <span class="now-l">· adesso</span>' : '') + '</span></p>';
     if (g.tasks.length) h += '<ul class="list' + (now ? ' strong' : '') + '">' + g.tasks.map((t) => taskHtml(t)).join('') + '</ul>';
     h += '</div>';
   }
