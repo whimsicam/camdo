@@ -212,53 +212,56 @@ function oggiModel() {
     const b = t.block ? blockByStart[t.block] : null;
     // finito il blocco, chi non è fatto sale tra le rimaste (e ci resta anche se lo spunti dopo)
     const doneMin = t.doneAt ? (ymd(new Date(t.doneAt)) === T ? toMin(hhmm(new Date(t.doneAt))) : -1) : -1;
-    if (b && toMin(b.end) <= nm && (!t.done || doneMin > toMin(b.end))) { rimaste.push({ t, from: 'era alle ' + b.start }); continue; }
+    if (b && toMin(b.end) <= nm && (!t.done || doneMin > toMin(b.end))) { rimaste.push({ t, from: b.start }); continue; }
     if (b) groups.find((g) => g.b === b).tasks.push(t); else loose.push(t);
   }
   return { T, nm, rimaste, groups, loose };
 }
+/* Una riga della lista: casella, titolo, nota grigia (ora o "da ieri"), pallino dell'etichetta. */
+function rowHtml(t, note) {
+  const tag = normTag(t.tag);
+  return '<li class="row' + (t.done ? ' done' : '') + '">' +
+    '<button class="check" type="button" data-id="' + esc(t.id) + '" aria-label="' + (t.done ? 'Riapri: ' : 'Segna come fatta: ') + esc(t.title) + '"><span class="box">' + (t.done ? '✓' : '') + '</span></button>' +
+    '<span class="title">' + esc(t.title) + '</span>' +
+    (note ? '<span class="when">' + esc(note) + '</span>' : '') +
+    '<span class="dot ' + esc(tag) + '" title="' + esc(tag) + '"></span></li>';
+}
+const byTime = (a, b) => toMin(a.block || '99:99') - toMin(b.block || '99:99');
+
+/* Oggi: una lista sola. Prima le rimaste, poi in ordine di orario, poi quelle senza orario. */
 function renderOggi() {
   const m = oggiModel(), d = parseYmd(m.T);
-  const all = m.rimaste.map((x) => x.t).concat(...m.groups.map((g) => g.tasks), m.loose);
-  const done = all.filter((t) => t.done).length;
-  let h = '<div class="narrow stack">';
-  h += '<div><h1>' + DOW_LONG[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</h1><p class="sub">' + done + ' fatte su ' + all.length + '</p></div>';
-  if (m.rimaste.length) {
-    h += '<section aria-label="Rimaste"><p class="label">rimaste</p><ul class="list">' + m.rimaste.map((x) => taskHtml(x.t, x.from)).join('') + '</ul></section>';
-  }
-  h += '<section aria-label="La giornata" class="blocks">';
-  for (const g of m.groups) {
-    const past = toMin(g.b.end) <= m.nm, now = !past && toMin(g.b.start) <= m.nm;
-    // blocco che è esso stesso la cosa da fare (stesso nome): il titolo si scrive una volta sola
-    const same = g.tasks.length === 1 && g.tasks[0].title.toLowerCase() === g.b.title.toLowerCase();
-    h += '<div><p class="block-head' + (past ? ' past' : '') + (now ? ' now' : '') + '"><span class="t">' + esc(g.b.start) + '–' + esc(g.b.end) + '</span><span>' + (same ? '' : esc(g.b.title)) + (now ? ' <span class="now-l">· adesso</span>' : '') + '</span></p>';
-    if (g.tasks.length) h += '<ul class="list' + (now ? ' strong' : '') + '">' + g.tasks.map((t) => taskHtml(t)).join('') + '</ul>';
-    h += '</div>';
-  }
-  h += '<div><p class="block-head past"><span class="t">—</span><span>quando capita</span></p><ul class="list">' + m.loose.map((t) => taskHtml(t)).join('') + '</ul>' +
-    '<form class="add" id="add"><label for="quick">+</label><input id="quick" autocomplete="off" enterkeyhint="done" placeholder="aggiungi… (#lavoro #kōki #siti)" value="' + esc(state.draft) + '"></form></div>';
-  h += '<p class="note">' + esc(calNote()) + ' · se un blocco finisce, quello che resta sale in cima</p>';
-  h += '</section>' + statusHtml() + '</div>';
-  return h;
+  const rest = m.groups.flatMap((g) => g.tasks).concat(m.loose).sort(byTime);
+  const rows = m.rimaste.map((x) => rowHtml(x.t, x.from)).concat(rest.map((t) => rowHtml(t, t.block || '')));
+  const all = m.rimaste.length + rest.length;
+  const done = m.rimaste.filter((x) => x.t.done).length + rest.filter((t) => t.done).length;
+  return '<div class="narrow stack">' +
+    '<div><h1>' + DOW_LONG[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</h1><p class="sub">' + done + ' fatte su ' + all + '</p></div>' +
+    '<ul class="rows">' + rows.join('') +
+    '<li><form class="add" id="add"><label for="quick">+</label><input id="quick" autocomplete="off" enterkeyhint="done" placeholder="aggiungi…" value="' + esc(state.draft) + '"></form></li></ul>' +
+    statusHtml() + '</div>';
 }
 
-/* Settimana: 7 giorni da oggi + "prima o poi". */
+/* Settimana: per ogni giorno la sua lista, poi "prima o poi". */
 function renderSettimana() {
   const T = today();
-  let h = '<div class="stack"><div><h1>' + parseYmd(T).getDate() + ' ' + MONTHS[parseYmd(T).getMonth()] + ' – ' + parseYmd(addDays(T, 6)).getDate() + ' ' + MONTHS[parseYmd(addDays(T, 6)).getMonth()] + '</h1><p class="note" style="margin-top:10px">' + esc(calNote()) + '</p></div><div class="week">';
+  const keep = (t) => !t.done || (t.doneAt || '').slice(0, 10) >= addDays(T, -1);
+  let h = '<div class="narrow stack"><h1>la settimana</h1>';
   for (let i = 0; i < 7; i++) {
     const day = addDays(T, i);
-    const tasks = state.tasks.filter((t) => t.date === day || (i === 0 && t.date && t.date < T && (!t.done || (t.doneAt || '').slice(0, 10) === T)));
-    tasks.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0) || (toMin(a.block || '99:99') - toMin(b.block || '99:99')));
-    h += '<section class="day' + (i === 0 ? ' today' : '') + '"><h2>' + dayShort(day) + (i === 0 ? ' · oggi' : '') + '</h2><div class="cal">' +
-      blocksOf(day).map((b) => '<span>' + esc(b.start) + ' ' + esc(b.title) + '</span>').join('') + '</div><ul class="list">';
-    h += tasks.length ? tasks.map((t) => '<li class="task' + (t.done ? ' done' : '') + '"><button class="check" type="button" data-id="' + esc(t.id) + '" aria-label="' + (t.done ? 'Riapri: ' : 'Segna come fatta: ') + esc(t.title) + '"><span class="box">' + (t.done ? '✓' : '') + '</span></button><span class="body"><span class="title">' + esc(t.title) + '</span>' + tagHtml(t, true) + '</span></li>').join('') : '<li class="empty">niente</li>';
-    h += '</ul></section>';
+    let rows;
+    if (i === 0) {
+      const m = oggiModel();
+      rows = m.rimaste.map((x) => rowHtml(x.t, x.from)).concat(m.groups.flatMap((g) => g.tasks).concat(m.loose).sort(byTime).map((t) => rowHtml(t, t.block || '')));
+    } else {
+      rows = state.tasks.filter((t) => t.date === day).sort(byTime).map((t) => rowHtml(t, t.block || ''));
+    }
+    h += '<section class="wday"><h2>' + (i === 0 ? 'oggi' : i === 1 ? 'domani' : DOW_LONG[parseYmd(day).getDay()] + ' ' + parseYmd(day).getDate()) + '</h2>' +
+      (rows.length ? '<ul class="rows">' + rows.join('') + '</ul>' : '<p class="nothing">niente</p>') + '</section>';
   }
-  const later = state.tasks.filter((t) => !t.date && (!t.done || (t.doneAt || '').slice(0, 10) === T));
-  h += '</div><section class="narrow" style="margin:0" aria-label="Prima o poi"><h2 style="margin-bottom:6px;font-weight:500">prima o poi</h2><ul class="list">' +
-    (later.length ? later.map((t) => taskHtml(t)).join('') : '<li class="empty" style="border-top:0">niente</li>') + '</ul></section>' + statusHtml() + '</div>';
-  return h;
+  const later = state.tasks.filter((t) => !t.date && keep(t));
+  h += '<section class="wday"><h2>prima o poi</h2>' + (later.length ? '<ul class="rows">' + later.map((t) => rowHtml(t, '')).join('') + '</ul>' : '<p class="nothing">niente</p>') + '</section>';
+  return h + statusHtml() + '</div>';
 }
 
 /* Calendario: griglia 8–24 sui 7 giorni (PC), un giorno alla volta (telefono). */

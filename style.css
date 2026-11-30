@@ -162,3 +162,16 @@ h2 { margin: 0; font-size: 15px; font-weight: 400; letter-spacing: .06em; }
   .oneday .ev .n { font-size: 13px; } .oneday .ev .h, .oneday .ev .c { font-size: 11px; }
 }
 @media (min-width: 701px) { .oneday { display: none; } }
+
+/* lista semplice (oggi, settimana): niente linee, solo righe */
+.rows { list-style: none; margin: 0; padding: 0; }
+.row { display: flex; align-items: center; gap: 10px; min-height: 46px; }
+.row.done { color: var(--mut); }
+.row.done .title { text-decoration: line-through; }
+.row .title { padding: 10px 0; }
+.when { flex-shrink: 0; font-size: 12px; font-style: italic; font-weight: 300; color: var(--mut); }
+.row .dot { margin-left: 2px; }
+.rows .add { border-bottom: 0; min-height: 46px; }
+.wday h2 { margin-bottom: 4px; font-weight: 500; }
+.nothing { margin: 8px 0 0; font-size: 13px; font-style: italic; font-weight: 300; color: var(--mut); }
+@media (max-width: 700px) { .row { gap: 8px; } .row .title { font-size: 15px; } }
