@@ -227,9 +227,11 @@ function rowHtml(t, note) {
     '<span class="title">' + esc(t.title) + '</span>' +
     (note ? '<span class="when">' + esc(note) + '</span>' : '') +
     '<span class="dot ' + esc(tag) + '" title="' + esc(tag) + '"></span>' +
-    '<button class="del" type="button" data-del="' + esc(t.id) + '" aria-label="Elimina: ' + esc(t.title) + '">×</button></li>';
+    '<button class="del" type="button" data-del="' + esc(t.id) + '" aria-label="Elimina: ' + esc(t.title) + '"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 7V4.5h4V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/></svg></button></li>';
 }
 const byTime = (a, b) => toMin(a.block || '99:99') - toMin(b.block || '99:99');
+
+const legendHtml = () => '<p class="legend" aria-label="Legenda colori">' + TAGS.map((t) => '<span><span class="dot ' + t + '"></span>' + t + '</span>').join('') + '</p>';
 
 /* Oggi: una lista sola. Prima le rimaste, poi in ordine di orario, poi quelle senza orario. */
 function renderOggi() {
@@ -239,7 +241,7 @@ function renderOggi() {
   const all = m.rimaste.length + rest.length;
   const done = m.rimaste.filter((x) => x.t.done).length + rest.filter((t) => t.done).length;
   return '<div class="narrow stack">' +
-    '<div><h1>' + DOW_LONG[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</h1><p class="sub">' + done + ' fatte su ' + all + '</p></div>' +
+    '<div><h1>' + DOW_LONG[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</h1><p class="sub">' + done + ' fatte su ' + all + '</p>' + legendHtml() + '</div>' +
     '<ul class="rows">' + rows.join('') +
     '<li><form class="add" id="add"><label for="quick">+</label><input id="quick" autocomplete="off" enterkeyhint="done" placeholder="aggiungi…" value="' + esc(state.draft) + '"></form></li></ul>' +
     statusHtml() + '</div>';
@@ -249,7 +251,7 @@ function renderOggi() {
 function renderSettimana() {
   const T = today();
   const keep = (t) => !t.done || (t.doneAt || '').slice(0, 10) >= addDays(T, -1);
-  let h = '<div class="stack"><h1>la settimana</h1><div class="wcols">';
+  let h = '<div class="stack"><div><h1>la settimana</h1>' + legendHtml() + '</div><div class="wcols">';
   for (let i = 0; i < 7; i++) {
     const day = addDays(T, i);
     let rows;

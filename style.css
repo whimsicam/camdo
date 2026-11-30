@@ -196,8 +196,14 @@ h2 { margin: 0; font-size: 15px; font-weight: 400; letter-spacing: .06em; }
 @media (max-width: 700px) { .row { gap: 8px; } .row .title { font-size: 15px; } }
 
 /* elimina: × grigia, su PC solo passando sopra la riga */
-.del { flex-shrink: 0; width: 30px; height: 40px; padding: 0; background: none; border: 0; color: var(--mut); font-size: 18px; line-height: 1; cursor: pointer; opacity: 0; }
+.del { flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 40px; padding: 0; background: none; border: 0; color: var(--mut); cursor: pointer; opacity: 0; }
+.del:hover { color: var(--ink); }
 .row:hover .del, .del:focus-visible { opacity: 1; }
 @media (hover: none) { .del { opacity: .55; } }
-.wcols .del { order: 2; width: 22px; height: 28px; font-size: 15px; }
+.wcols .del { order: 2; width: 22px; height: 28px; }
+.wcols .del svg { width: 13px; height: 13px; }
 .linkbtn { padding: 0; background: none; border: 0; color: var(--ink); text-decoration: underline; cursor: pointer; font-size: inherit; }
+
+/* legenda colori */
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0 0; font-size: 12px; color: var(--mut); }
+.legend > span { display: inline-flex; align-items: center; gap: 6px; }
