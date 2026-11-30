@@ -1,7 +1,7 @@
 // CAM Do — service worker: tiene in cache l'app per aprirla anche offline.
 // I dati non passano da qui: li salva l'app (localStorage) e li legge da GitHub.
-const VERSION = 'camdo-v4';
-const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
+const VERSION = 'camdo-v5';
+const SHELL = ['./', 'index.html', 'style.css?v=5', 'app.js?v=5', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -18,7 +18,8 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin && !isFont) return;
   // prima la rete (così gli aggiornamenti arrivano subito), la cache se offline
   e.respondWith(
-    fetch(e.request).then((res) => {
+    // no-cache: chiede sempre al server se il file è cambiato (Pages altrimenti lo tiene 10 minuti)
+    fetch(url.origin === location.origin ? new Request(e.request, { cache: 'no-cache' }) : e.request).then((res) => {
       if (res.ok || res.type === 'opaque') { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy)); }
       return res;
     }).catch(() => caches.match(e.request, { ignoreSearch: true }).then((r) => r || caches.match('index.html')))

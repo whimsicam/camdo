@@ -357,4 +357,9 @@ function applyTheme() { document.documentElement.dataset.theme = cfg.theme || 'a
 applyTheme();
 render();
 sync(true);
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
+  // quando arriva una versione nuova dell'app, ricarica una volta da sola
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller) { reloaded = true; location.reload(); } });
+}
