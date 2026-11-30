@@ -1,7 +1,7 @@
 'use strict';
 /* CAM Do — to-do list di CAM. Claude scrive il piano, CAM spunta.
-   Dati in un repo privato (default whimsicam/camdo-data), letti e scritti con la GitHub API.
-   Senza token l'app gira in modalità demo con dati finti. */
+   I dati stanno in data/ di questo stesso repo (whimsicam/camdo), letti e scritti con la GitHub API.
+   Senza token l'app legge i dati pubblicati e non può spuntare. */
 
 const DOW = ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'];
 const DOW_LONG = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
@@ -9,7 +9,6 @@ const MONTHS = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'l
 const TAGS = ['lavoro', 'kōki', 'siti'];
 const TASKS_PATH = 'data/tasks.json';
 const CAL_PATH = 'data/calendar.json';
-const INBOX_PATH = 'data/inbox';
 const KEY = { cfg: 'camdo.cfg', cache: 'camdo.cache', queue: 'camdo.queue' };
 
 /* ---------- stato ---------- */
@@ -17,14 +16,14 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* pieno o bloccato */ } }
 };
-let cfg = Object.assign({ owner: 'whimsicam', repo: 'camdo-data', token: '', theme: 'auto' }, store.get(KEY.cfg, {}));
+let cfg = Object.assign({ owner: 'whimsicam', repo: 'camdo', token: '', theme: 'auto' }, store.get(KEY.cfg, {}));
 let queue = store.get(KEY.queue, []);           // modifiche non ancora salvate su GitHub
 const cache = store.get(KEY.cache, null);
 const state = {
   tasks: cache ? cache.tasks : [],
   cal: cache ? cache.cal : { updated: null, days: {} },
   savedAt: cache ? cache.savedAt : null,
-  demo: !cfg.token,
+  readonly: !cfg.token,
   busy: false,
   error: null,
   calDay: 0,
@@ -88,18 +87,6 @@ async function writeJson(path, data, sha, message) {
   const r = await gh(path, { method: 'PUT', body: { message, content: b64encode(JSON.stringify(data, null, 2) + '\n'), sha: sha || undefined } });
   return r.content.sha;
 }
-async function readInbox() {
-  let list;
-  try { list = await gh(INBOX_PATH); } catch (e) { if (e.status === 404) return []; throw e; }
-  const files = [];
-  for (const f of (Array.isArray(list) ? list : [])) {
-    if (f.type !== 'file' || f.name.startsWith('.')) continue;
-    const full = await gh(f.path);
-    files.push({ path: f.path, sha: full.sha, text: b64decode(full.content) });
-  }
-  return files;
-}
-
 /* ---------- modifiche (idempotenti, si possono riapplicare dopo un conflitto) ---------- */
 function applyOps(tasks, ops) {
   const out = tasks.map((t) => Object.assign({}, t));
@@ -120,38 +107,42 @@ let chain = Promise.resolve();
 const serial = (fn) => (chain = chain.then(fn, fn));
 
 function saveLocal() {
-  if (state.demo) return;
   store.set(KEY.queue, queue);
   store.set(KEY.cache, { tasks: state.tasks, cal: state.cal, savedAt: state.savedAt });
 }
 
-async function pushOnce(withInbox) {
-  const [t, c] = await Promise.all([readJson(TASKS_PATH), withInbox ? readJson(CAL_PATH) : Promise.resolve(null)]);
+async function pushOnce(withCal) {
+  const [t, c] = await Promise.all([readJson(TASKS_PATH), withCal ? readJson(CAL_PATH) : Promise.resolve(null)]);
   if (c) state.cal = c.data || { updated: null, days: {} };
-  const inbox = withInbox ? await readInbox() : [];
-  // id legato al file: se la cancellazione dall'inbox fallisce, al giro dopo non si crea un doppione
-  const inboxOps = inbox.map((f) => { const task = taskFromText(f.text, 'siri'); if (task) task.id = 'i_' + f.sha.slice(0, 12); return task; })
-    .filter(Boolean).map((task) => ({ type: 'add', task }));
   const sent = queue.length;
-  const ops = queue.slice(0, sent).concat(inboxOps);
+  const ops = queue.slice(0, sent);
   let tasks = (t.data && t.data.tasks) || [];
   if (ops.length) {
     tasks = applyOps(tasks, ops);
     await writeJson(TASKS_PATH, { updated: isoNow(), tasks }, t.sha, opMessage(ops));
     state.savedAt = hhmm(new Date());
-    for (const f of inbox) { try { await gh(f.path, { method: 'DELETE', body: { message: 'inbox unita', sha: f.sha } }); } catch (e) { /* riprova al prossimo giro */ } }
   }
   queue = queue.slice(sent);
   state.tasks = applyOps(tasks, queue);
 }
 
-function sync(withInbox) {
+/* senza token: legge i file pubblicati con il sito (sola lettura) */
+async function readPublished() {
+  const get = async (p) => { const r = await fetch(p + '?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status); return r.json(); };
+  const [t, c] = await Promise.all([get(TASKS_PATH), get(CAL_PATH)]);
+  state.tasks = t.tasks || []; state.cal = c || { updated: null, days: {} };
+}
+
+function sync(withCal) {
   return serial(async () => {
-    if (state.demo) { render(); return; }
+    if (state.readonly) {
+      try { await readPublished(); state.error = null; } catch (e) { state.error = navigator.onLine ? 'non trovo i dati' : null; }
+      saveLocal(); render(); return;
+    }
     if (!navigator.onLine) { state.error = null; render(); return; }
     state.busy = true; render();
     for (let attempt = 0; attempt < 4; attempt++) {
-      try { await pushOnce(withInbox); state.error = null; break; }
+      try { await pushOnce(withCal); state.error = null; break; }
       catch (e) {
         if ((e.status === 409 || e.status === 422) && attempt < 3) continue; // file cambiato nel frattempo: rileggo e riapplico
         state.error = e.status === 401 ? 'token non valido' : e.status === 404 ? 'repo o file non trovato' : e.status === 403 ? 'il token non ha i permessi' : 'non riesco a salvare (' + (e.status || 'rete') + ')';
@@ -164,36 +155,15 @@ function sync(withInbox) {
 }
 
 function change(op) {
+  if (state.readonly) { state.error = null; flash('per spuntare e aggiungere serve il token (⚙)'); return; }
   queue.push(op);
   state.tasks = applyOps(state.tasks, [op]);
   saveLocal(); render();
-  if (!state.demo) sync(false);
+  sync(false);
 }
 
-/* ---------- demo ---------- */
-function demoData() {
-  const t = today(), d = (n) => addDays(t, n);
-  const mk = (title, tag, date, block, done) => ({ id: newId(), title, tag, date, block, done: !!done, doneAt: done ? t + 'T15:30:00' : null, createdAt: isoNow(), by: 'claude', note: '' });
-  const days = {};
-  days[t] = [{ start: '09:30', end: '09:50', title: 'Leggere Chronicam', cal: 'camlendar' }, { start: '15:00', end: '18:00', title: 'Blocco di lavoro', cal: 'work' }, { start: '20:30', end: '21:45', title: 'Palestra', cal: 'camlendar' }, { start: '22:00', end: '23:00', title: 'Kōki e siti', cal: 'camlendar' }];
-  days[d(1)] = [{ start: '19:00', end: '20:00', title: 'Studio', cal: 'camlendar' }, { start: '21:30', end: '22:30', title: 'Siti', cal: 'camlendar' }];
-  days[d(2)] = [{ start: '20:30', end: '21:45', title: 'Palestra', cal: 'camlendar' }];
-  days[d(4)] = [{ start: '17:30', end: '18:00', title: 'Fantacalcio', cal: 'camlendar' }];
-  days[d(6)] = [{ start: '21:00', end: '23:30', title: 'Film', cal: 'camlendar' }];
-  return {
-    cal: { updated: isoNow(), days },
-    tasks: [
-      mk('Cosa rimasta da ieri', 'siti', d(-1), null),
-      mk('Cosa di lavoro già fatta', 'lavoro', t, '15:00', true),
-      mk('Cosa di lavoro da fare', 'lavoro', t, '15:00'),
-      mk('Una cosa per Kōki', 'kōki', t, '22:00'),
-      mk('Una cosa per i siti', 'siti', t, '22:00'),
-      mk('Cosa di domani', 'siti', d(1), '21:30'),
-      mk('Altra cosa di lavoro', 'lavoro', d(2), null),
-      mk('Un giorno o l’altro', 'kōki', null, null)
-    ]
-  };
-}
+let flashMsg = '', flashTimer = null;
+function flash(msg) { flashMsg = msg; render(); clearTimeout(flashTimer); flashTimer = setTimeout(() => { flashMsg = ''; render(); }, 4000); }
 
 /* ---------- viste ---------- */
 const $app = document.getElementById('app');
@@ -217,7 +187,8 @@ function calNote() {
 }
 function statusHtml() {
   let s;
-  if (state.demo) s = 'modalità demo · <a href="#impostazioni">aggiungi il token</a> per usare i tuoi dati';
+  if (flashMsg) s = esc(flashMsg);
+  else if (state.readonly) s = 'sola lettura · <a href="#impostazioni">aggiungi il token</a> per spuntare e aggiungere';
   else if (state.error) s = esc(state.error) + ' · <a href="#impostazioni">impostazioni</a>';
   else if (!navigator.onLine && queue.length) s = 'offline · ' + queue.length + (queue.length === 1 ? ' modifica in attesa' : ' modifiche in attesa');
   else if (!navigator.onLine) s = 'offline · ultima versione salvata';
@@ -318,8 +289,8 @@ function renderCalendario() {
 function renderImpostazioni() {
   return '<div class="narrow stack"><h1>impostazioni</h1>' +
     '<form class="form" id="settings">' +
-    '<div class="field"><label for="s-owner">proprietario del repo dei dati</label><input id="s-owner" value="' + esc(cfg.owner) + '" autocomplete="off" autocapitalize="off"></div>' +
-    '<div class="field"><label for="s-repo">repo dei dati (privato)</label><input id="s-repo" value="' + esc(cfg.repo) + '" autocomplete="off" autocapitalize="off"></div>' +
+    '<div class="field"><label for="s-owner">proprietario del repo</label><input id="s-owner" value="' + esc(cfg.owner) + '" autocomplete="off" autocapitalize="off"></div>' +
+    '<div class="field"><label for="s-repo">repo</label><input id="s-repo" value="' + esc(cfg.repo) + '" autocomplete="off" autocapitalize="off"></div>' +
     '<div class="field"><label for="s-token">token GitHub (fine-grained, solo Contents su quel repo)</label><input id="s-token" type="password" value="' + esc(cfg.token) + '" autocomplete="off" autocapitalize="off" spellcheck="false"></div>' +
     '<div class="field"><label for="s-theme">tema</label><select id="s-theme">' + ['auto', 'chiaro', 'scuro'].map((t) => '<option' + (cfg.theme === t ? ' selected' : '') + '>' + t + '</option>').join('') + '</select></div>' +
     '<button class="btn" type="submit">salva</button></form>' +
@@ -364,7 +335,7 @@ $app.addEventListener('submit', (e) => {
     store.set(KEY.cfg, cfg);
     applyTheme();
     if (!cfg.token) { location.reload(); return; }
-    if (state.demo) { state.demo = false; state.tasks = []; state.cal = { updated: null, days: {} }; queue = []; }
+    state.readonly = false;
     location.hash = 'oggi';
     sync(true);
   }
@@ -379,7 +350,6 @@ function applyTheme() { document.documentElement.dataset.theme = cfg.theme || 'a
 
 /* ---------- avvio ---------- */
 applyTheme();
-if (state.demo) { const d = demoData(); state.tasks = d.tasks; state.cal = d.cal; queue = []; }
 render();
 sync(true);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
