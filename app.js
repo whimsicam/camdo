@@ -92,6 +92,7 @@ function applyOps(tasks, ops) {
   const out = tasks.map((t) => Object.assign({}, t));
   for (const op of ops) {
     if (op.type === 'add') { if (!out.some((t) => t.id === op.task.id)) out.push(Object.assign({}, op.task)); }
+    else if (op.type === 'del') { const i = out.findIndex((x) => x.id === op.id); if (i >= 0) out.splice(i, 1); }
     else if (op.type === 'set') { const t = out.find((x) => x.id === op.id); if (t) { t.done = op.done; t.doneAt = op.doneAt; } }
   }
   return out;
@@ -99,6 +100,7 @@ function applyOps(tasks, ops) {
 function opMessage(ops) {
   if (ops.length === 1 && ops[0].type === 'set') return (ops[0].done ? 'fatto: ' : 'riaperto: ') + (ops[0].title || ops[0].id);
   if (ops.length === 1 && ops[0].type === 'add') return 'aggiunto: ' + ops[0].task.title;
+  if (ops.length === 1 && ops[0].type === 'del') return 'eliminato: ' + (ops[0].title || ops[0].id);
   return 'CAM Do: ' + ops.length + ' modifiche';
 }
 
@@ -162,8 +164,8 @@ function change(op) {
   sync(false);
 }
 
-let flashMsg = '', flashTimer = null;
-function flash(msg) { flashMsg = msg; render(); clearTimeout(flashTimer); flashTimer = setTimeout(() => { flashMsg = ''; render(); }, 4000); }
+let flashMsg = '', flashTimer = null, undoTask = null;
+function flash(msg, undo) { flashMsg = msg; undoTask = undo || null; render(); clearTimeout(flashTimer); flashTimer = setTimeout(() => { flashMsg = ''; undoTask = null; render(); }, undo ? 7000 : 4000); }
 
 /* ---------- viste ---------- */
 const $app = document.getElementById('app');
@@ -187,7 +189,7 @@ function calNote() {
 }
 function statusHtml() {
   let s;
-  if (flashMsg) s = esc(flashMsg);
+  if (flashMsg) s = esc(flashMsg) + (undoTask ? ' · <button class="linkbtn" type="button" id="undo">annulla</button>' : '');
   else if (state.readonly) s = 'sola lettura · <a href="#impostazioni">aggiungi il token</a> per spuntare e aggiungere';
   else if (state.error) s = esc(state.error) + ' · <a href="#impostazioni">impostazioni</a>';
   else if (!navigator.onLine && queue.length) s = 'offline · ' + queue.length + (queue.length === 1 ? ' modifica in attesa' : ' modifiche in attesa');
@@ -224,7 +226,8 @@ function rowHtml(t, note) {
     '<button class="check" type="button" data-id="' + esc(t.id) + '" aria-label="' + (t.done ? 'Riapri: ' : 'Segna come fatta: ') + esc(t.title) + '"><span class="box">' + (t.done ? '✓' : '') + '</span></button>' +
     '<span class="title">' + esc(t.title) + '</span>' +
     (note ? '<span class="when">' + esc(note) + '</span>' : '') +
-    '<span class="dot ' + esc(tag) + '" title="' + esc(tag) + '"></span></li>';
+    '<span class="dot ' + esc(tag) + '" title="' + esc(tag) + '"></span>' +
+    '<button class="del" type="button" data-del="' + esc(t.id) + '" aria-label="Elimina: ' + esc(t.title) + '">×</button></li>';
 }
 const byTime = (a, b) => toMin(a.block || '99:99') - toMin(b.block || '99:99');
 
@@ -321,6 +324,19 @@ $app.addEventListener('click', (e) => {
     if (!t) return;
     const done = !t.done;
     change({ type: 'set', id: t.id, title: t.title, done, doneAt: done ? isoNow() : null });
+    return;
+  }
+  const del = e.target.closest('.del');
+  if (del) {
+    const t = state.tasks.find((x) => x.id === del.dataset.del);
+    if (!t || state.readonly) { change({ type: 'del' }); return; }
+    change({ type: 'del', id: t.id, title: t.title });
+    flash('eliminato «' + t.title + '»', t);
+    return;
+  }
+  if (e.target.id === 'undo' && undoTask) {
+    const t = undoTask; flashMsg = ''; undoTask = null; clearTimeout(flashTimer);
+    change({ type: 'add', task: t });
     return;
   }
   const chip = e.target.closest('[data-day]');
