@@ -1,17 +1,17 @@
 :root {
   --bg: #E8E7E3; --ink: #161616; --mut: #64625D; --line: #CFCDC7; --soft: rgba(22,22,22,.07);
-  --lav: #A86A12; --kok: #2F7A4F; --sit: #2A62A8;
+  --lav: #A86A12; --kok: #2F7A4F; --sit: #2A62A8; --per: #A8475A;
   color-scheme: light;
 }
 [data-theme="scuro"] {
   --bg: #1E1E1D; --ink: #E9E7E2; --mut: #9E9C96; --line: #393835; --soft: rgba(233,231,226,.08);
-  --lav: #E0A84A; --kok: #6CC18E; --sit: #7FAEEA;
+  --lav: #E0A84A; --kok: #6CC18E; --sit: #7FAEEA; --per: #E08C9C;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   [data-theme="auto"] {
     --bg: #1E1E1D; --ink: #E9E7E2; --mut: #9E9C96; --line: #393835; --soft: rgba(233,231,226,.08);
-    --lav: #E0A84A; --kok: #6CC18E; --sit: #7FAEEA;
+    --lav: #E0A84A; --kok: #6CC18E; --sit: #7FAEEA; --per: #E08C9C;
     color-scheme: dark;
   }
 }
@@ -70,7 +70,7 @@ h2 { margin: 0; font-size: 15px; font-weight: 400; letter-spacing: .06em; }
 .from { margin-left: 10px; font-size: 12px; font-style: italic; font-weight: 300; color: var(--mut); }
 .tag { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--mut); }
 .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--mut); flex-shrink: 0; }
-.dot.lavoro { background: var(--lav); } .dot.kōki { background: var(--kok); } .dot.siti { background: var(--sit); }
+.dot.lavoro { background: var(--lav); } .dot.kōki { background: var(--kok); } .dot.siti { background: var(--sit); } .dot.personale { background: var(--per); }
 
 /* oggi: blocks */
 .block-head { margin: 0; display: flex; align-items: baseline; gap: 18px; padding-bottom: 6px; font-size: 14px; }
