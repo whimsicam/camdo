@@ -132,20 +132,6 @@
       "createdAt": "2026-12-02T20:30:00+01:00",
       "by": "claude",
       "note": "dopo il barbiere; se no nel weekend o quando sei libero a Milano. Entro il 16/12 (il 17 parti)"
-    },
-    {
-      "id": "t_test_bot",
-      "title": "Test camdo-bot",
-      "tag": "lavoro",
-      "date": "2026-12-03",
-      "block": "23:00",
-      "eventId": "m1tn8r5jk5t06dnis0ttclm23c",
-      "cal": "work",
-      "done": true,
-      "doneAt": "2026-12-03T11:25:00+01:00",
-      "createdAt": "2026-12-03T11:25:00+01:00",
-      "by": "claude",
-      "note": ""
     }
   ]
 }
