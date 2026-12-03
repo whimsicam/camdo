@@ -1,6 +1,6 @@
 // CAM Do — service worker: tiene in cache l'app per aprirla anche offline.
 // I dati non passano da qui: li salva l'app (localStorage) e li legge da GitHub.
-const VERSION = 'camdo-v8';
+const VERSION = 'camdo-v9';
 const SHELL = ['./', 'index.html', 'style.css?v=7', 'app.js?v=7', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

@@ -6,7 +6,7 @@
 const DOW = ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'];
 const DOW_LONG = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
 const MONTHS = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
-const TAGS = ['lavoro', 'kōki', 'siti', 'personale'];
+const TAGS = ['lavoro', 'projects', 'personale'];
 const TASKS_PATH = 'data/tasks.json';
 const CAL_PATH = 'data/calendar.json';
 const KEY = { cfg: 'camdo.cfg', cache: 'camdo.cache', queue: 'camdo.queue' };
@@ -52,13 +52,13 @@ function sinceLabel(date) {
 
 /* ---------- utilità ---------- */
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const normTag = (t) => { t = String(t || '').toLowerCase(); return t.startsWith('k') ? 'kōki' : (TAGS.includes(t) ? t : ''); };
+const normTag = (t) => { t = String(t || '').toLowerCase(); if (/^(k[oō]ki|siti|projects?|progetti)$/.test(t)) return 'projects'; return TAGS.includes(t) ? t : ''; };
 const newId = () => 't_' + today().replace(/-/g, '') + '_' + Math.random().toString(36).slice(2, 7);
 
 function taskFromText(text, by, date) {
   const raw = String(text || '').replace(/\s+/g, ' ').trim();
-  const m = raw.match(/#(lavoro|k[oō]ki|siti|personale)\b/i);
-  const title = raw.replace(/#(lavoro|k[oō]ki|siti|personale)\b/gi, '').replace(/\s+/g, ' ').trim();
+  const m = raw.match(/#(lavoro|projects?|progetti|k[oō]ki|siti|personale)\b/i);
+  const title = raw.replace(/#(lavoro|projects?|progetti|k[oō]ki|siti|personale)\b/gi, '').replace(/\s+/g, ' ').trim();
   if (!title) return null;
   return { id: newId(), title, tag: m ? normTag(m[1]) : '', date: date === undefined ? today() : date, block: null,
     done: false, doneAt: null, createdAt: isoNow(), by, note: '' };

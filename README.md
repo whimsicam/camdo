@@ -2,7 +2,7 @@
 
 La to-do list di CAM. Claude scrive il piano, CAM spunta.
 
-- **oggi**: le rimaste in cima, poi la giornata blocco per blocco (ogni blocco di calendario con le sue cose da fare), poi "quando capita" con il campo per aggiungere al volo (`#lavoro`, `#kōki`, `#siti`).
+- **oggi**: le rimaste in cima, poi la giornata blocco per blocco (ogni blocco di calendario con le sue cose da fare), poi "quando capita" con il campo per aggiungere al volo (`#lavoro`, `#projects`, `#personale`).
 - **settimana**: i 7 giorni da oggi e "prima o poi".
 - **calendario**: i blocchi dei 7 giorni, in sola lettura.
 
