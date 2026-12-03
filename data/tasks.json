@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:05:18+01:00",
+  "updated": "2026-12-03T19:49:06+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -239,8 +239,8 @@
       "block": "14:05",
       "eventId": "qlu3ra247d6i9vvb689k322tkc",
       "cal": "work",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-03T19:49:06+01:00",
       "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
       "note": ""
