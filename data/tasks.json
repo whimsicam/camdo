@@ -120,6 +120,18 @@
       "createdAt": "2026-12-01T19:10:00+01:00",
       "by": "claude",
       "note": "quando sei in centro a Milano"
+    },
+    {
+      "id": "t_20261202_10",
+      "title": "Riportare il maglione da Mango",
+      "tag": "personale",
+      "date": "2026-12-04",
+      "block": "12:30",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-02T20:30:00+01:00",
+      "by": "claude",
+      "note": "dopo il barbiere; se no nel weekend o quando sei libero a Milano. Entro il 16/12 (il 17 parti)"
     }
   ]
 }

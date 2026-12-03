@@ -1,0 +1,38 @@
+name: Libera i blocchi delle cose fatte
+
+on:
+  push:
+    branches: [main]
+    paths: [data/tasks.json]
+  workflow_dispatch:
+
+concurrency:
+  group: libera-blocchi
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-auth requests
+      - run: python scripts/libera_blocchi.py
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          CAL_WORK: ${{ secrets.CAL_WORK }}
+          CAL_CAMLENDAR: ${{ secrets.CAL_CAMLENDAR }}
+      - name: Salva calendar.json se è cambiato
+        run: |
+          git diff --quiet data/calendar.json && exit 0
+          git config user.name "camdo-bot"
+          git config user.email "camdo-bot@users.noreply.github.com"
+          git add data/calendar.json
+          git commit -m "Calendario: liberati i blocchi delle cose fatte"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 3; done
+          exit 1
