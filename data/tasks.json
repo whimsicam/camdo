@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:46:43+01:00",
+  "updated": "2026-12-03T11:40:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -132,6 +132,104 @@
       "createdAt": "2026-12-02T20:30:00+01:00",
       "by": "claude",
       "note": "dopo il barbiere; se no nel weekend o quando sei libero a Milano. Entro il 16/12 (il 17 parti)"
+    },
+    {
+      "id": "t_20261201_20",
+      "title": "Scrivere a Oscar",
+      "tag": "personale",
+      "date": "2026-12-01",
+      "block": "08:30",
+      "eventId": "d7t3eplf0at03ukbr3ooe8097g",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261203_21",
+      "title": "Dire a Michele: permesso venerdì (barbiere)",
+      "tag": "personale",
+      "date": "2026-12-03",
+      "block": "10:00",
+      "eventId": "_6l0j4h9o710k2b9k70q4cb9k8cp3eba261144b9p6srk8c1j8ookah1k8k",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": "30 minuti venerdì 4/12 dalle 12:15"
+    },
+    {
+      "id": "t_20261203_22",
+      "title": "Controllare che siano arrivate le 3 spedizioni",
+      "tag": "personale",
+      "date": "2026-12-03",
+      "block": "12:00",
+      "eventId": "o64u0plbepnudl2j096pnp287k",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261203_23",
+      "title": "Scrivere a Emma",
+      "tag": "personale",
+      "date": "2026-12-03",
+      "block": "18:45",
+      "eventId": "3raruab0d9g99o6scni5s7dg34",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": "era per ieri"
+    },
+    {
+      "id": "t_20261204_24",
+      "title": "Chiamate Rivarolo: scuola guida + Comune",
+      "tag": "personale",
+      "date": "2026-12-04",
+      "block": "11:00",
+      "eventId": "_8d230ci48kpjib9g8513ib9k68rk6ba16p1jgb9j64rjgh1k60o44dhl6s",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": "patente: visita medica + rinnovo; carta d'identità: appuntamento in anagrafe tra il 21 e il 23/12"
+    },
+    {
+      "id": "t_20261204_25",
+      "title": "Dare a Caterina i soldi della valigia (30 €)",
+      "tag": "personale",
+      "date": "2026-12-04",
+      "block": "13:00",
+      "eventId": "_6d0j6e1l851kaba170p3cb9k8gpjcba288p4cb9j70q48e1o8go30c238k",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261204_26",
+      "title": "Scrivere o chiamare Manu",
+      "tag": "personale",
+      "date": "2026-12-04",
+      "block": "18:00",
+      "eventId": "44lsu6hsg6gsj2kbe597rqf61c",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": ""
     }
   ]
 }
