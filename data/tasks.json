@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:49:08+01:00",
+  "updated": "2026-12-03T20:30:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -258,6 +258,20 @@
       "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_20261204_27",
+      "title": "Richiamare numero sconosciuto",
+      "tag": "personale",
+      "date": "2026-12-04",
+      "block": "11:20",
+      "eventId": "2tkg8tnnn94bg4cl15v0ubeios",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T20:30:00+01:00",
+      "by": "claude",
+      "note": "subito dopo le chiamate a Rivarolo"
     }
   ]
 }
