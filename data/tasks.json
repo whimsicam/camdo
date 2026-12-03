@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:35:36+01:00",
+  "updated": "2026-12-03T12:40:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -152,8 +152,8 @@
       "title": "Dire a Michele: permesso venerdì (barbiere)",
       "tag": "personale",
       "date": "2026-12-03",
-      "block": "10:00",
-      "eventId": "_6l0j4h9o710k2b9k70q4cb9k8cp3eba261144b9p6srk8c1j8ookah1k8k",
+      "block": "14:00",
+      "eventId": "15s3n98kqh4ef0qallg57b5h3o",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
@@ -166,8 +166,8 @@
       "title": "Controllare che siano arrivate le 3 spedizioni",
       "tag": "personale",
       "date": "2026-12-03",
-      "block": "12:00",
-      "eventId": "o64u0plbepnudl2j096pnp287k",
+      "block": "16:05",
+      "eventId": "chbkik6emfeecbbp39ciq8cg98",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
@@ -228,6 +228,34 @@
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T11:40:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261203_27",
+      "title": "Lavoro KT (max 2 ore)",
+      "tag": "lavoro",
+      "date": "2026-12-03",
+      "block": "14:05",
+      "eventId": "qlu3ra247d6i9vvb689k322tkc",
+      "cal": "work",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T12:40:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261203_28",
+      "title": "Analyticam: rivederlo e trovare migliorie",
+      "tag": "projects",
+      "date": "2026-12-03",
+      "block": "17:50",
+      "eventId": "j9g9ltj1emmou6isksd3jnbmd4",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
       "note": ""
     }
