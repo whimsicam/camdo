@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:01:34+01:00",
+  "updated": "2026-12-04T18:16:41+01:00",
   "days": {
     "2026-12-04": [
       {
@@ -51,12 +51,6 @@
         "cal": "camlendar"
       },
       {
-        "start": "13:00",
-        "end": "13:05",
-        "title": "Soldi valigia Caterina (30 €)",
-        "cal": "camlendar"
-      },
-      {
         "start": "14:00",
         "end": "14:05",
         "title": "Bagnare le piante",
@@ -88,6 +82,12 @@
       }
     ],
     "2026-12-05": [
+      {
+        "start": "09:30",
+        "end": "10:35",
+        "title": "Pulizie di casa",
+        "cal": "camlendar"
+      },
       {
         "start": "10:40",
         "end": "10:45",
