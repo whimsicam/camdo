@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:16:59+01:00",
+  "updated": "2026-12-04T13:18:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -274,6 +274,20 @@
       "createdAt": "2026-12-03T20:30:00+01:00",
       "by": "claude",
       "note": "subito dopo le chiamate a Rivarolo"
+    },
+    {
+      "id": "t_20261204_28",
+      "title": "Prenotare taglio capelli da Merci a Vous (ven 5/2 ore 12:30)",
+      "tag": "personale",
+      "date": "2027-01-28",
+      "block": "12:00",
+      "eventId": "egmtneq3mteh86bal5h3f039ac",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-04T13:18:00+01:00",
+      "by": "claude",
+      "note": ""
     }
   ]
 }
