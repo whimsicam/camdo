@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:00:12+01:00",
+  "updated": "2026-12-04T18:01:20+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -125,13 +125,15 @@
       "id": "t_20261202_10",
       "title": "Riportare il maglione da Mango",
       "tag": "personale",
-      "date": "2026-12-04",
-      "block": "12:30",
+      "date": "2026-12-05",
+      "block": "12:10",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-02T20:30:00+01:00",
       "by": "claude",
-      "note": "dopo il barbiere; se no nel weekend o quando sei libero a Milano. Entro il 16/12 (il 17 parti)"
+      "note": "sabato mattina prima del pranzo da Risoelatte. Entro il 16/12 (il 17 parti)",
+      "eventId": "24lta27m3tji7piq1ej4efmqn8",
+      "cal": "camlendar"
     },
     {
       "id": "t_20261201_20",
