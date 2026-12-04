@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:55:00+01:00",
+  "updated": "2026-12-04T13:16:59+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -155,8 +155,8 @@
       "block": "09:50",
       "eventId": "hjl0gkgrdq3kmr0dlg4t23ga6o",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-04T13:16:59+01:00",
       "createdAt": "2026-12-03T11:40:00+01:00",
       "by": "claude",
       "note": "30 minuti oggi (venerdì 4/12) dalle 12:15",
