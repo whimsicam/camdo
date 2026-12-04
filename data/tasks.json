@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:19:00+01:00",
+  "updated": "2026-12-04T17:09:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -192,17 +192,17 @@
     },
     {
       "id": "t_20261204_24",
-      "title": "Chiamate Rivarolo: scuola guida + Comune",
+      "title": "Chiamare scuola guida Rivarolo (patente)",
       "tag": "personale",
       "date": "2026-12-04",
       "block": "11:00",
       "eventId": "_8d230ci48kpjib9g8513ib9k68rk6ba16p1jgb9j64rjgh1k60o44dhl6s",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-04T17:09:00+01:00",
       "createdAt": "2026-12-03T11:40:00+01:00",
       "by": "claude",
-      "note": "patente: visita medica + rinnovo; carta d'identità: appuntamento in anagrafe tra il 21 e il 23/12"
+      "note": "fatto: consegna documenti lun 21/12, visita medica gio 24/12 mattina"
     },
     {
       "id": "t_20261204_25",
@@ -288,6 +288,21 @@
       "createdAt": "2026-12-04T13:18:00+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_20261204_29",
+      "title": "Chiamare il Comune di Rivarolo (carta d'identità)",
+      "tag": "personale",
+      "date": "2026-12-09",
+      "block": "10:00",
+      "eventId": "j5ar4kb283a8pgs23o7ti86i70",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-04T17:09:00+01:00",
+      "by": "claude",
+      "note": "il 4/12 non hanno risposto; orari 9:30–12:00. Appuntamento in anagrafe tra il 21 e il 23/12, chiedere cosa portare (foto?)",
+      "slips": 1
     }
   ]
 }
