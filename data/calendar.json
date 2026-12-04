@@ -1,33 +1,13 @@
 {
-  "updated": "2026-12-03T15:05:35+01:00",
+  "updated": "2026-12-04T01:55:00+01:00",
   "days": {
-    "2026-11-30": [
+    "2026-12-04": [
       {
-        "start": "15:30",
-        "end": "15:45",
-        "title": "Mandare a Michele le sezioni del report EGM",
-        "cal": "work"
-      },
-      {
-        "start": "15:45",
-        "end": "18:45",
-        "title": "Report EGM: ultima sezione",
-        "cal": "work"
-      },
-      {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Studio (CAM Study)",
+        "start": "08:50",
+        "end": "09:05",
+        "title": "CAM's Elevn (crediti Claude fino alle 12)",
         "cal": "camlendar"
       },
-      {
-        "start": "20:30",
-        "end": "21:45",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      }
-    ],
-    "2026-12-01": [
       {
         "start": "09:30",
         "end": "09:50",
@@ -37,157 +17,25 @@
       {
         "start": "09:50",
         "end": "10:05",
-        "title": "Bonifici: affitto + Spotify Ema",
+        "title": "Dire a Michele: permesso oggi (barbiere)",
         "cal": "camlendar"
       },
       {
-        "start": "10:00",
-        "end": "10:15",
-        "title": "Chiedere update a Kristi",
-        "cal": "work"
-      },
-      {
-        "start": "14:20",
-        "end": "15:20",
-        "title": "Report EGM – rivedere sezione stagista + commenti",
-        "cal": "work"
-      },
-      {
-        "start": "15:20",
-        "end": "17:20",
-        "title": "Report EGM – finire ultima sezione",
-        "cal": "work"
-      },
-      {
-        "start": "18:40",
-        "end": "19:00",
-        "title": "Guanti da sci – guardare e comprare (Decathlon o altro)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:30",
-        "end": "21:45",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "21:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "23:30",
-        "end": "23:59",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      }
-    ],
-    "2026-12-02": [
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:00",
-        "end": "10:20",
-        "title": "Aggiornamento CAM Cash",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:30",
-        "end": "13:40",
-        "title": "Scrivi a Emma",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:30",
-        "end": "14:45",
-        "title": "Chiedere update a Tom sul report EGM",
-        "cal": "work"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00",
-        "title": "Report EGM: integrare il contributo di Tom",
-        "cal": "work"
-      },
-      {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:30",
-        "end": "21:45",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      }
-    ],
-    "2026-12-03": [
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:05",
-        "title": "Dire a Michele: permesso venerdì",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:05",
-        "end": "16:05",
-        "title": "Lavoro KT (max 2 ore)",
-        "cal": "work"
-      },
-      {
-        "start": "16:20",
-        "end": "17:50",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:50",
-        "end": "18:45",
+        "start": "10:05",
+        "end": "11:00",
         "title": "Analyticam: rivederlo e trovare migliorie",
         "cal": "camlendar"
       },
       {
-        "start": "18:45",
-        "end": "18:55",
-        "title": "Scrivi a Emma",
+        "start": "11:00",
+        "end": "11:20",
+        "title": "Chiamate Rivarolo: scuola guida + Comune",
         "cal": "camlendar"
       },
       {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:00",
-        "end": "23:30",
-        "title": "Serata film: Il dottor Stranamore",
-        "cal": "camlendar"
-      }
-    ],
-    "2026-12-04": [
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
+        "start": "11:20",
+        "end": "11:30",
+        "title": "Richiamare numero sconosciuto",
         "cal": "camlendar"
       },
       {
@@ -200,6 +48,12 @@
         "start": "12:30",
         "end": "13:00",
         "title": "Barbiere (Merci a Vous)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "13:00",
+        "end": "13:05",
+        "title": "Soldi valigia Caterina (30 €)",
         "cal": "camlendar"
       },
       {
@@ -227,31 +81,213 @@
         "cal": "camlendar"
       },
       {
-        "start": "23:30",
+        "start": "22:00",
         "end": "23:59",
-        "title": "Lettura (30 min)",
+        "title": "Esci",
         "cal": "camlendar"
       }
     ],
     "2026-12-05": [
       {
-        "start": "10:00",
-        "end": "19:00",
-        "title": "Como con Caterina (da confermare col meteo)",
+        "start": "10:40",
+        "end": "10:45",
+        "title": "Chiedi a Francesco per la cena di martedì con sua mamma",
+        "cal": "camlendar"
+      },
+      {
+        "start": "10:50",
+        "end": "11:30",
+        "title": "Spesa",
+        "cal": "camlendar"
+      },
+      {
+        "start": "11:45",
+        "end": "12:10",
+        "title": "Inizia a partire → Mango, poi Risoelatte",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:10",
+        "end": "12:40",
+        "title": "Mango: reso del maglione",
+        "cal": "camlendar"
+      },
+      {
+        "start": "13:00",
+        "end": "14:30",
+        "title": "Pranzo da Risoelatte",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:35",
+        "end": "15:15",
+        "title": "Decathlon: guanti da sci",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "title": "CAM's Elevn (seguito di venerdì)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "20:00",
+        "end": "20:30",
+        "title": "Inizia a partire → Salotto Orsini",
+        "cal": "camlendar"
+      },
+      {
+        "start": "20:30",
+        "end": "22:00",
+        "title": "Cena da Salotto Orsini (o da Caterina)",
         "cal": "camlendar"
       }
     ],
     "2026-12-06": [
       {
-        "start": "13:00",
-        "end": "19:00",
-        "title": "Hyrox Milan: a vedere la gara",
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Studio (CAM Study)",
         "cal": "camlendar"
       },
       {
-        "start": "23:30",
-        "end": "23:59",
+        "start": "13:30",
+        "end": "14:15",
+        "title": "Poker: le basi",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:15",
+        "end": "14:45",
         "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:00",
+        "end": "16:20",
+        "title": "Palestra (a casa) – Wings",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:55",
+        "end": "18:50",
+        "title": "Inizia a partire → Hyrox (Rho Fiera)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:50",
+        "end": "22:00",
+        "title": "Hyrox Milan – a vedere la gara",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Studio (CAM Study)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:00",
+        "end": "12:15",
+        "title": "Scrivi a Eleonora",
+        "cal": "camlendar"
+      },
+      {
+        "start": "13:45",
+        "end": "16:00",
+        "title": "Film della settimana",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:30",
+        "end": "17:00",
+        "title": "Inizia a partire → Corso di ceramica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:00",
+        "end": "20:00",
+        "title": "Corso di ceramica con Caterina",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Studio (CAM Study)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "11:30",
+        "end": "12:15",
+        "title": "Poker: pratica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:00",
+        "end": "14:30",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:45",
+        "end": "16:15",
+        "title": "Mock di colloquio (CAM Study)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:30",
+        "end": "16:45",
+        "title": "Scrivi a Emanuela",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:45",
+        "end": "19:45",
+        "title": "Riordino casa + preparativi cena",
+        "cal": "camlendar"
+      },
+      {
+        "start": "20:00",
+        "end": "22:00",
+        "title": "Cena con Francesco e sua mamma (da confermare)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:05",
+        "title": "Bagnare le piante",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "start": "09:00",
+        "end": "09:25",
+        "title": "Esci di casa",
+        "cal": "camlendar"
+      },
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "start": "09:00",
+        "end": "09:25",
+        "title": "Esci di casa",
+        "cal": "camlendar"
+      },
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
         "cal": "camlendar"
       }
     ]

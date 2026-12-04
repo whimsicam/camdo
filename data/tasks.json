@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:30:00+01:00",
+  "updated": "2026-12-04T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -151,15 +151,16 @@
       "id": "t_20261203_21",
       "title": "Dire a Michele: permesso venerdì (barbiere)",
       "tag": "personale",
-      "date": "2026-12-03",
-      "block": "14:00",
-      "eventId": "15s3n98kqh4ef0qallg57b5h3o",
+      "date": "2026-12-04",
+      "block": "09:50",
+      "eventId": "hjl0gkgrdq3kmr0dlg4t23ga6o",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T11:40:00+01:00",
       "by": "claude",
-      "note": "30 minuti venerdì 4/12 dalle 12:15"
+      "note": "30 minuti oggi (venerdì 4/12) dalle 12:15",
+      "slips": 1
     },
     {
       "id": "t_20261203_22",
@@ -249,15 +250,16 @@
       "id": "t_20261203_28",
       "title": "Analyticam: rivederlo e trovare migliorie",
       "tag": "projects",
-      "date": "2026-12-03",
-      "block": "17:50",
-      "eventId": "j9g9ltj1emmou6isksd3jnbmd4",
+      "date": "2026-12-04",
+      "block": "10:05",
+      "eventId": "ep62qg56lup02cudr3l1l1bmcg",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261204_27",
