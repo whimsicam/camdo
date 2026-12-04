@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:09:00+01:00",
+  "updated": "2026-12-04T17:10:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -294,7 +294,7 @@
       "title": "Chiamare il Comune di Rivarolo (carta d'identità)",
       "tag": "personale",
       "date": "2026-12-09",
-      "block": "10:00",
+      "block": "11:00",
       "eventId": "j5ar4kb283a8pgs23o7ti86i70",
       "cal": "camlendar",
       "done": false,

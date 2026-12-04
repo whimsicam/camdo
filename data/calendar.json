@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:09:00+01:00",
+  "updated": "2026-12-04T17:10:00+01:00",
   "days": {
     "2026-12-04": [
       {
@@ -277,8 +277,8 @@
         "cal": "camlendar"
       },
       {
-        "start": "10:00",
-        "end": "10:15",
+        "start": "11:00",
+        "end": "11:15",
         "title": "Chiamare il Comune di Rivarolo (carta d'identità)",
         "cal": "camlendar"
       }
