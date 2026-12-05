@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:16:41+01:00",
+  "updated": "2026-12-05T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -254,30 +254,31 @@
       "id": "t_20261203_28",
       "title": "Analyticam: rivederlo e trovare migliorie",
       "tag": "projects",
-      "date": "2026-12-04",
-      "block": "10:05",
-      "eventId": "ep62qg56lup02cudr3l1l1bmcg",
+      "date": "2026-12-05",
+      "block": "17:45",
+      "eventId": "mqc897frsb4rrd88do2ftrssqs",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261204_27",
       "title": "Richiamare numero sconosciuto",
       "tag": "personale",
-      "date": "2026-12-04",
-      "block": "11:20",
-      "eventId": "2tkg8tnnn94bg4cl15v0ubeios",
+      "date": "2026-12-05",
+      "block": "17:30",
+      "eventId": "ihass5r1gu01u39gqmudasofso",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T20:30:00+01:00",
       "by": "claude",
-      "note": "subito dopo le chiamate a Rivarolo"
+      "note": "subito dopo le chiamate a Rivarolo",
+      "slips": 1
     },
     {
       "id": "t_20261204_28",

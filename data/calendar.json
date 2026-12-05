@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-04T18:16:41+01:00",
+  "updated": "2026-12-05T01:55:00+01:00",
   "days": {
-    "2026-12-04": [
-      {
-        "start": "08:50",
-        "end": "09:05",
-        "title": "CAM's Elevn (crediti Claude fino alle 12)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "09:50",
-        "end": "10:05",
-        "title": "Dire a Michele: permesso oggi (barbiere)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:05",
-        "end": "11:00",
-        "title": "Analyticam: rivederlo e trovare migliorie",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:00",
-        "end": "11:20",
-        "title": "Chiamate Rivarolo: scuola guida + Comune",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:20",
-        "end": "11:30",
-        "title": "Richiamare numero sconosciuto",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:05",
-        "end": "12:30",
-        "title": "Inizia a partire → Barbiere",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:30",
-        "end": "13:00",
-        "title": "Barbiere (Merci a Vous)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "16:30",
-        "end": "17:30",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:30",
-        "end": "17:45",
-        "title": "Formazione fantacalcio",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "18:05",
-        "title": "Scrivi o chiama Manu",
-        "cal": "camlendar"
-      },
-      {
-        "start": "22:00",
-        "end": "23:59",
-        "title": "Esci",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-05": [
       {
         "start": "09:30",
@@ -128,6 +48,18 @@
         "start": "16:00",
         "end": "17:30",
         "title": "CAM's Elevn (seguito di venerdì)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:30",
+        "end": "17:40",
+        "title": "Richiamare numero sconosciuto",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:45",
+        "end": "18:40",
+        "title": "Analyticam: rivederlo e trovare migliorie",
         "cal": "camlendar"
       },
       {
@@ -294,6 +226,26 @@
         "start": "09:30",
         "end": "09:50",
         "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:00",
+        "end": "14:05",
+        "title": "Bagnare le piante",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:30",
+        "end": "17:45",
+        "title": "Formazione fantacalcio",
         "cal": "camlendar"
       }
     ]
