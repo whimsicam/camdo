@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:31:31+01:00",
+  "updated": "2026-12-06T16:31:37+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -319,8 +319,8 @@
       "block": "16:30",
       "eventId": "a1s9v358vrbmfpmoililsq2o84",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-06T16:31:37+01:00",
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "slittate da venerdì 4/12",
