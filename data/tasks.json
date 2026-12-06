@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:56:00+01:00",
+  "updated": "2026-12-06T16:31:31+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -130,8 +130,8 @@
       "tag": "personale",
       "date": "2026-12-06",
       "block": "11:40",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-06T16:31:31+01:00",
       "createdAt": "2026-12-02T20:30:00+01:00",
       "by": "claude",
       "note": "sabato mattina prima del pranzo da Risoelatte. Entro il 16/12 (il 17 parti)",
