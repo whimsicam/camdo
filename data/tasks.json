@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:31:37+01:00",
+  "updated": "2026-12-07T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -113,16 +113,16 @@
       "id": "t_20261201_01",
       "title": "Comprare i guanti da sci da Decathlon",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "11:40",
+      "date": "2026-12-11",
+      "block": "10:00",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-01T19:10:00+01:00",
       "by": "claude",
       "note": "dopo il pranzo da Risoelatte, sei già in centro",
-      "eventId": "r81m5a7fed9vsufpalis1aamh0",
+      "eventId": "iqr5jgn9o32aurtvh9iq6dma5s",
       "cal": "camlendar",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261202_10",
@@ -271,16 +271,16 @@
       "id": "t_20261204_27",
       "title": "Richiamare numero sconosciuto",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "10:00",
-      "eventId": "70hdv4k88vh8rkmepk7ujv247k",
+      "date": "2026-12-07",
+      "block": "11:30",
+      "eventId": "hccunf2qv6udgjas36qvkhmh7s",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T20:30:00+01:00",
       "by": "claude",
-      "note": "subito dopo le chiamate a Rivarolo",
-      "slips": 2
+      "note": "subito dopo le chiamate a Rivarolo ⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261204_28",
@@ -330,16 +330,16 @@
       "id": "t_20261205_42",
       "title": "Chiedere a Francesco per la cena di martedì con sua mamma",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "10:00",
-      "eventId": "70hdv4k88vh8rkmepk7ujv247k",
+      "date": "2026-12-07",
+      "block": "11:30",
+      "eventId": "hccunf2qv6udgjas36qvkhmh7s",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "prima della spesa",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261205_43",
@@ -360,57 +360,61 @@
       "id": "t_20261206_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "10:30",
-      "eventId": "26cv9l31c1kasjssbo0ek914r0",
+      "date": "2026-12-10",
+      "block": "22:00",
+      "eventId": "dg8p77q9fcpvahqqmqk0cov924",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261206_42",
       "title": "Poker: le basi",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "13:30",
-      "eventId": "3ctdbh360j7853mi33u0mb4hfg",
+      "date": "2026-12-07",
+      "block": "12:15",
+      "eventId": "d3cffin8i8tk74aih63ihr6rq8",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261206_43",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "14:15",
-      "eventId": "coas51ku1rvao2sut47et30bu8",
+      "date": "2026-12-09",
+      "block": "18:00",
+      "eventId": "n65b5jhtmakgph8odh4h0mnp7o",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261206_44",
       "title": "Palestra (a casa) – Wings",
       "tag": "personale",
-      "date": "2026-12-06",
-      "block": "15:00",
-      "eventId": "p5q0sqe5ek4doct61lqji1olog",
+      "date": "2026-12-10",
+      "block": "20:30",
+      "eventId": "769h97epd324jk1p89aaiq4454",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261207_41",
