@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:55:00+01:00",
+  "updated": "2026-12-07T12:06:34+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -423,20 +423,6 @@
       "date": "2026-12-07",
       "block": "10:30",
       "eventId": "09a8eiu7uqst5fcjfg1ni1l0s8",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-04T18:16:41+01:00",
-      "by": "claude",
-      "note": ""
-    },
-    {
-      "id": "t_20261207_42",
-      "title": "Scrivere a Eleonora",
-      "tag": "personale",
-      "date": "2026-12-07",
-      "block": "12:00",
-      "eventId": "4iuir92qqgg4n8pnsqbkma5olc",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
