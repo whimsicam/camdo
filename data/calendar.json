@@ -1,53 +1,29 @@
 {
-  "updated": "2026-12-08T14:20:00+01:00",
+  "updated": "2026-12-08T14:25:00+01:00",
   "days": {
     "2026-12-08": [
       {
-        "start": "14:20",
-        "end": "14:35",
-        "title": "Scrivere a Francesco + richiamare numero sconosciuto",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:35",
-        "end": "15:05",
+        "start": "15:30",
+        "end": "16:00",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
       },
       {
-        "start": "15:10",
-        "end": "16:40",
-        "title": "Mock di colloquio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "16:45",
+        "start": "16:00",
         "end": "17:00",
-        "title": "Scrivi a Emanuela",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:00",
-        "end": "18:00",
         "title": "Studio (CAM Study)",
         "cal": "camlendar"
       },
       {
-        "start": "18:00",
-        "end": "18:45",
+        "start": "17:00",
+        "end": "17:45",
         "title": "Poker: le basi",
         "cal": "camlendar"
       },
       {
-        "start": "18:45",
-        "end": "19:45",
-        "title": "Riordino casa + preparativi cena",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:00",
-        "end": "22:00",
-        "title": "Cena con Francesco e sua mamma (da confermare)",
+        "start": "17:45",
+        "end": "18:30",
+        "title": "Fare la spesa",
         "cal": "camlendar"
       },
       {
@@ -77,6 +53,12 @@
         "cal": "camlendar"
       },
       {
+        "start": "11:30",
+        "end": "11:40",
+        "title": "Richiamare numero sconosciuto",
+        "cal": "camlendar"
+      },
+      {
         "start": "18:00",
         "end": "18:30",
         "title": "Lettura (30 min)",
@@ -86,6 +68,12 @@
         "start": "18:30",
         "end": "19:15",
         "title": "Poker: pratica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:15",
+        "end": "19:30",
+        "title": "Scrivi a Emanuela",
         "cal": "camlendar"
       },
       {
