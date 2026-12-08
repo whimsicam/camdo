@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:25:00+01:00",
+  "updated": "2026-12-08T14:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -515,6 +515,18 @@
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "se la cena è fuori basta il riordino"
+    },
+    {
+      "id": "t_20261208_47",
+      "title": "Mostra Marina Abramović \"Element\"",
+      "tag": "personale",
+      "date": null,
+      "block": null,
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-08T14:55:00+01:00",
+      "by": "claude",
+      "note": "Palazzo Citterio, Brera · 1-2h · fino al 24/2/2027"
     }
   ]
 }
