@@ -1,57 +1,13 @@
 {
-  "updated": "2026-12-07T01:55:00+01:00",
+  "updated": "2026-12-08T01:56:00+01:00",
   "days": {
-    "2026-12-07": [
+    "2026-12-08": [
       {
-        "start": "10:30",
-        "end": "11:30",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:30",
-        "end": "11:45",
+        "start": "10:00",
+        "end": "10:15",
         "title": "Scrivere a Francesco + richiamare numero sconosciuto",
         "cal": "camlendar"
       },
-      {
-        "start": "12:00",
-        "end": "12:15",
-        "title": "Scrivi a Eleonora",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:15",
-        "end": "13:00",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:45",
-        "end": "16:00",
-        "title": "Film della settimana",
-        "cal": "camlendar"
-      },
-      {
-        "start": "16:30",
-        "end": "17:00",
-        "title": "Inizia a partire → Corso di ceramica",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:00",
-        "end": "20:00",
-        "title": "Corso di ceramica con Caterina",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:45",
-        "end": "22:40",
-        "title": "Analyticam: rivederlo e trovare migliorie",
-        "cal": "camlendar"
-      }
-    ],
-    "2026-12-08": [
       {
         "start": "10:30",
         "end": "11:30",
@@ -62,6 +18,12 @@
         "start": "11:30",
         "end": "12:15",
         "title": "Poker: pratica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:15",
+        "end": "13:00",
+        "title": "Poker: le basi",
         "cal": "camlendar"
       },
       {
@@ -147,6 +109,12 @@
         "cal": "camlendar"
       },
       {
+        "start": "18:00",
+        "end": "18:55",
+        "title": "Analyticam: rivederlo e trovare migliorie",
+        "cal": "camlendar"
+      },
+      {
         "start": "20:30",
         "end": "21:50",
         "title": "Palestra (a casa) – Wings",
@@ -185,7 +153,35 @@
         "cal": "camlendar"
       }
     ],
-    "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-12": [
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "start": "15:30",
+        "end": "17:45",
+        "title": "Film della settimana",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-14": [
+      {
+        "start": "09:00",
+        "end": "09:25",
+        "title": "Esci di casa",
+        "cal": "camlendar"
+      },
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      }
+    ]
   }
 }

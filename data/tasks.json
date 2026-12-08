@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:06:34+01:00",
+  "updated": "2026-12-08T01:56:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -256,31 +256,31 @@
       "id": "t_20261203_28",
       "title": "Analyticam: rivederlo e trovare migliorie",
       "tag": "projects",
-      "date": "2026-12-07",
-      "block": "21:45",
-      "eventId": "suu4olggkjgsp9q8hddjqp2bu4",
+      "date": "2026-12-10",
+      "block": "18:00",
+      "eventId": "l0u067bu9gtti2b8qosjen8njo",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T12:40:00+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 3
+      "slips": 4
     },
     {
       "id": "t_20261204_27",
       "title": "Richiamare numero sconosciuto",
       "tag": "personale",
-      "date": "2026-12-07",
-      "block": "11:30",
-      "eventId": "hccunf2qv6udgjas36qvkhmh7s",
+      "date": "2026-12-08",
+      "block": "10:00",
+      "eventId": "d2ddbgk6t6filc7qn3ig9nlo98",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-03T20:30:00+01:00",
       "by": "claude",
       "note": "subito dopo le chiamate a Rivarolo ⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 3
+      "slips": 4
     },
     {
       "id": "t_20261204_28",
@@ -330,16 +330,16 @@
       "id": "t_20261205_42",
       "title": "Chiedere a Francesco per la cena di martedì con sua mamma",
       "tag": "personale",
-      "date": "2026-12-07",
-      "block": "11:30",
-      "eventId": "hccunf2qv6udgjas36qvkhmh7s",
+      "date": "2026-12-08",
+      "block": "10:00",
+      "eventId": "d2ddbgk6t6filc7qn3ig9nlo98",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": "prima della spesa",
-      "slips": 2
+      "note": "prima della spesa ⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261205_43",
@@ -375,16 +375,16 @@
       "id": "t_20261206_42",
       "title": "Poker: le basi",
       "tag": "personale",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "block": "12:15",
-      "eventId": "d3cffin8i8tk74aih63ihr6rq8",
+      "eventId": "ukp57edr7qmllfcn5304b0n0c8",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261206_43",
@@ -420,29 +420,31 @@
       "id": "t_20261207_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-07",
+      "date": "2026-12-12",
       "block": "10:30",
-      "eventId": "09a8eiu7uqst5fcjfg1ni1l0s8",
+      "eventId": "b864919jou7o6o1g3i23c7j6hs",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261207_43",
       "title": "Film della settimana",
       "tag": "personale",
-      "date": "2026-12-07",
-      "block": "13:45",
-      "eventId": "k26p337icq1ogcumohgb1vavg8",
+      "date": "2026-12-13",
+      "block": "15:30",
+      "eventId": "esr8j84ohsqhfmb8455lha2m0s",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261208_41",
