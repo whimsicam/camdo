@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:51:11+01:00",
+  "updated": "2026-12-08T17:51:15+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -523,7 +523,7 @@
       "date": null,
       "block": null,
       "done": true,
-      "doneAt": "2026-12-08T17:51:11+01:00",
+      "doneAt": "2026-12-08T17:51:13+01:00",
       "createdAt": "2026-12-08T14:55:00+01:00",
       "by": "claude",
       "note": "Palazzo Citterio, Brera · 1-2h · fino al 24/2/2027"
