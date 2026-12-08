@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:52:20+01:00",
+  "updated": "2026-12-08T20:20:18+01:00",
   "days": {
     "2026-12-08": [
       {
@@ -94,12 +94,6 @@
         "start": "09:30",
         "end": "09:50",
         "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "18:55",
-        "title": "Analyticam: rivederlo e trovare migliorie",
         "cal": "camlendar"
       },
       {
