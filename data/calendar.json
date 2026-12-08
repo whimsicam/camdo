@@ -1,47 +1,41 @@
 {
-  "updated": "2026-12-08T01:56:00+01:00",
+  "updated": "2026-12-08T14:20:00+01:00",
   "days": {
     "2026-12-08": [
       {
-        "start": "10:00",
-        "end": "10:15",
+        "start": "14:20",
+        "end": "14:35",
         "title": "Scrivere a Francesco + richiamare numero sconosciuto",
         "cal": "camlendar"
       },
       {
-        "start": "10:30",
-        "end": "11:30",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:30",
-        "end": "12:15",
-        "title": "Poker: pratica",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:15",
-        "end": "13:00",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:30",
+        "start": "14:35",
+        "end": "15:05",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
       },
       {
-        "start": "14:45",
-        "end": "16:15",
+        "start": "15:10",
+        "end": "16:40",
         "title": "Mock di colloquio (CAM Study)",
         "cal": "camlendar"
       },
       {
-        "start": "16:30",
-        "end": "16:45",
+        "start": "16:45",
+        "end": "17:00",
         "title": "Scrivi a Emanuela",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:00",
+        "end": "18:00",
+        "title": "Studio (CAM Study)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:00",
+        "end": "18:45",
+        "title": "Poker: le basi",
         "cal": "camlendar"
       },
       {
@@ -86,6 +80,12 @@
         "start": "18:00",
         "end": "18:30",
         "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:30",
+        "end": "19:15",
+        "title": "Poker: pratica",
         "cal": "camlendar"
       },
       {
