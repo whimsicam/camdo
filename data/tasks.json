@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:37:34+01:00",
+  "updated": "2026-12-09T11:45:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -113,13 +113,13 @@
       "id": "t_20261201_01",
       "title": "Comprare i guanti da sci da Decathlon",
       "tag": "personale",
-      "date": "2026-12-11",
-      "block": "10:00",
+      "date": "2026-12-15",
+      "block": "13:00",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-01T19:10:00+01:00",
       "by": "claude",
-      "note": "dopo il pranzo da Risoelatte, sei già in centro",
+      "note": "",
       "eventId": "iqr5jgn9o32aurtvh9iq6dma5s",
       "cal": "camlendar",
       "slips": 2
@@ -541,6 +541,20 @@
       "done": true,
       "doneAt": "2026-12-08T17:51:11+01:00",
       "createdAt": "2026-12-08T17:15:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261209_41",
+      "title": "Scrivere a Federica (Cina Pokémon)",
+      "tag": "personale",
+      "date": "2026-12-14",
+      "block": "13:30",
+      "eventId": "sish0i9oid0fjpdii8nf162r38",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-09T11:45:00+01:00",
       "by": "claude",
       "note": ""
     }
