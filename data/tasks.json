@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:40:00+01:00",
+  "updated": "2026-12-09T11:37:34+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -275,8 +275,8 @@
       "block": "11:30",
       "eventId": "0bthigkcnqatb6inqg91q7a00g",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-09T11:37:34+01:00",
       "createdAt": "2026-12-03T20:30:00+01:00",
       "by": "claude",
       "note": "",
