@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:20:06+01:00",
+  "updated": "2026-12-09T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -375,16 +375,16 @@
       "id": "t_20261206_42",
       "title": "Poker: le basi",
       "tag": "personale",
-      "date": "2026-12-08",
-      "block": "17:00",
-      "eventId": "ukp57edr7qmllfcn5304b0n0c8",
+      "date": "2026-12-10",
+      "block": "18:00",
+      "eventId": "hjn0gr398ji3j3k4v0bug7ovec",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": "",
-      "slips": 2
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261206_43",
@@ -450,15 +450,16 @@
       "id": "t_20261208_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-08",
-      "block": "16:00",
-      "eventId": "6kk5ku2fp90jmrq9h8hki5q4vc",
+      "date": "2026-12-11",
+      "block": "10:00",
+      "eventId": "96s0gpldtaotb75afb2pntfeic",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261208_42",
@@ -478,15 +479,16 @@
       "id": "t_20261208_43",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-08",
-      "block": "15:30",
-      "eventId": "gtgqnvdplosdui9fripustmbbg",
+      "date": "2026-12-10",
+      "block": "23:00",
+      "eventId": "q7uq1e7qtrluq1o3p0g0amocek",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261208_45",
