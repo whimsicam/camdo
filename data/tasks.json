@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:55:00+01:00",
+  "updated": "2026-12-09T11:30:41+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -304,8 +304,8 @@
       "block": "11:00",
       "eventId": "j5ar4kb283a8pgs23o7ti86i70",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-09T11:30:41+01:00",
       "createdAt": "2026-12-04T17:09:00+01:00",
       "by": "claude",
       "note": "il 4/12 non hanno risposto; orari 9:30–12:00. Appuntamento in anagrafe tra il 21 e il 23/12, chiedere cosa portare (foto?)",
