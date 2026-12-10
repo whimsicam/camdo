@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:45:00+01:00",
+  "updated": "2026-12-10T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -494,15 +494,16 @@
       "id": "t_20261208_45",
       "title": "Scrivere a Emanuela",
       "tag": "personale",
-      "date": "2026-12-09",
-      "block": "19:15",
-      "eventId": "39dain88atjk8efb34h09pdpno",
+      "date": "2026-12-10",
+      "block": "18:00",
+      "eventId": "m3j6b5787qp17b4knvjrgroca4",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261208_46",
