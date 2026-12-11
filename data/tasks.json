@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:06:00+01:00",
+  "updated": "2026-12-11T11:31:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -583,6 +583,20 @@
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T11:06:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261211_44",
+      "title": "Palestra (a casa)",
+      "tag": "personale",
+      "date": "2026-12-11",
+      "block": "12:30",
+      "eventId": "4kolclqiv4ait24jkp91p54kn4",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-11T11:31:00+01:00",
       "by": "claude",
       "note": ""
     }
