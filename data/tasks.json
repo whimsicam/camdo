@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:55:00+01:00",
+  "updated": "2026-12-11T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -360,16 +360,16 @@
       "id": "t_20261206_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-10",
-      "block": "22:00",
-      "eventId": "dg8p77q9fcpvahqqmqk0cov924",
+      "date": "2026-12-11",
+      "block": "15:00",
+      "eventId": "rc18v3lr5uvj2u0dhbee5k49v0",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261206_42",
@@ -405,16 +405,16 @@
       "id": "t_20261206_44",
       "title": "Palestra (a casa) – Wings",
       "tag": "personale",
-      "date": "2026-12-10",
-      "block": "20:30",
-      "eventId": "769h97epd324jk1p89aaiq4454",
+      "date": "2026-12-12",
+      "block": "17:00",
+      "eventId": "octsqmsca7gb751ee7dc7t08r4",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261207_41",
@@ -479,31 +479,31 @@
       "id": "t_20261208_43",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-10",
-      "block": "23:00",
-      "eventId": "q7uq1e7qtrluq1o3p0g0amocek",
+      "date": "2026-12-11",
+      "block": "16:15",
+      "eventId": "if0eadi6lithgsdbp4kqq8aq2c",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261208_45",
       "title": "Scrivere a Emanuela",
       "tag": "personale",
-      "date": "2026-12-10",
-      "block": "18:00",
-      "eventId": "m3j6b5787qp17b4knvjrgroca4",
+      "date": "2026-12-11",
+      "block": "11:15",
+      "eventId": "69omj6ihcv1iv6qmah4iuu83cc",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261208_46",
