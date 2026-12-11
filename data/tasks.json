@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:48:29+01:00",
+  "updated": "2026-12-11T11:06:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -402,21 +402,6 @@
       "slips": 1
     },
     {
-      "id": "t_20261206_44",
-      "title": "Palestra (a casa) – Wings",
-      "tag": "personale",
-      "date": "2026-12-12",
-      "block": "17:45",
-      "eventId": "octsqmsca7gb751ee7dc7t08r4",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-04T18:16:41+01:00",
-      "by": "claude",
-      "note": "",
-      "slips": 2
-    },
-    {
       "id": "t_20261207_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
@@ -584,6 +569,20 @@
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T10:48:29+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261211_43",
+      "title": "Lettura (30 min)",
+      "tag": "personale",
+      "date": "2026-12-12",
+      "block": "18:00",
+      "eventId": "q7740plnuia9m3i9vaaekltmpk",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-11T11:06:00+01:00",
       "by": "claude",
       "note": ""
     }
