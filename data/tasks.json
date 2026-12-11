@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:56:03+01:00",
+  "updated": "2026-12-11T19:22:34+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -423,21 +423,6 @@
       "date": "2026-12-12",
       "block": "21:00",
       "eventId": "esr8j84ohsqhfmb8455lha2m0s",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-04T18:16:41+01:00",
-      "by": "claude",
-      "note": "",
-      "slips": 1
-    },
-    {
-      "id": "t_20261208_41",
-      "title": "Studio (CAM Study)",
-      "tag": "personale",
-      "date": "2026-12-11",
-      "block": "10:00",
-      "eventId": "96s0gpldtaotb75afb2pntfeic",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
