@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:07:00+01:00",
+  "updated": "2026-12-11T18:56:28+01:00",
   "days": {
     "2026-12-11": [
       {
@@ -72,12 +72,6 @@
         "start": "19:35",
         "end": "20:05",
         "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:10",
-        "end": "21:00",
-        "title": "Fototessera con l'IA",
         "cal": "camlendar"
       },
       {
