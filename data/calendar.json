@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:25:26+01:00",
+  "updated": "2026-12-11T10:50:00+01:00",
   "days": {
     "2026-12-11": [
       {
@@ -33,9 +33,15 @@
         "cal": "camlendar"
       },
       {
-        "start": "16:15",
-        "end": "16:45",
-        "title": "Lettura (30 min)",
+        "start": "16:35",
+        "end": "17:05",
+        "title": "Inizia a partire → treno per Rivarolo",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:15",
+        "end": "20:14",
+        "title": "Milano Centrale → Rivarolo Canavese",
         "cal": "camlendar"
       },
       {
@@ -51,8 +57,14 @@
         "cal": "camlendar"
       },
       {
-        "start": "19:00",
-        "end": "19:30",
+        "start": "18:45",
+        "end": "19:15",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:15",
+        "end": "19:45",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
       },
@@ -77,17 +89,59 @@
         "cal": "camlendar"
       },
       {
-        "start": "17:00",
-        "end": "18:20",
+        "start": "14:30",
+        "end": "17:30",
+        "title": "Pokémon Go con tuo cugino (forse)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:45",
+        "end": "19:05",
         "title": "Palestra (a casa) – Wings",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "23:15",
+        "title": "Film della settimana",
         "cal": "camlendar"
       }
     ],
     "2026-12-13": [
       {
-        "start": "15:30",
-        "end": "17:45",
-        "title": "Film della settimana",
+        "start": "09:00",
+        "end": "12:30",
+        "title": "Alpette: sistemare",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:30",
+        "end": "17:30",
+        "title": "Pokémon Go con tuo cugino (forse)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:05",
+        "end": "18:20",
+        "title": "Inizia a partire → treno per Milano",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:21",
+        "end": "21:50",
+        "title": "Rivarolo Canavese → Milano Centrale",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:45",
+        "end": "19:15",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:30",
+        "end": "21:00",
+        "title": "CAM's Elevn: prossima cosa della lista",
         "cal": "camlendar"
       }
     ],
