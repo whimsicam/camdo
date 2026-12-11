@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:06:00+01:00",
+  "updated": "2026-12-11T15:39:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -391,7 +391,7 @@
       "title": "Lettura (30 min)",
       "tag": "personale",
       "date": "2026-12-11",
-      "block": "19:15",
+      "block": "23:30",
       "eventId": "n65b5jhtmakgph8odh4h0mnp7o",
       "cal": "camlendar",
       "done": false,
@@ -613,6 +613,34 @@
       "createdAt": "2026-12-11T13:06:00+01:00",
       "by": "claude",
       "note": "in treno"
+    },
+    {
+      "id": "t_20261211_46",
+      "title": "Fototessera con l'IA",
+      "tag": "personale",
+      "date": "2026-12-11",
+      "block": "19:15",
+      "eventId": "el1ujqnc1rs6j1pql9n8073ha4",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-11T15:39:00+01:00",
+      "by": "claude",
+      "note": ""
+    },
+    {
+      "id": "t_20261211_47",
+      "title": "Stampare la fototessera",
+      "tag": "personale",
+      "date": "2026-12-12",
+      "block": "09:30",
+      "eventId": "2up4rqk3d0vq1p9nf9u4upbhs0",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-11T15:39:00+01:00",
+      "by": "claude",
+      "note": ""
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:06:00+01:00",
+  "updated": "2026-12-11T15:39:00+01:00",
   "days": {
     "2026-12-11": [
       {
@@ -76,8 +76,8 @@
       },
       {
         "start": "19:15",
-        "end": "19:45",
-        "title": "Lettura (30 min)",
+        "end": "20:05",
+        "title": "Fototessera con l'IA",
         "cal": "camlendar"
       },
       {
@@ -85,9 +85,27 @@
         "end": "23:00",
         "title": "CAM's Elevn: prossima cosa della lista",
         "cal": "camlendar"
+      },
+      {
+        "start": "23:30",
+        "end": "00:00",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
       }
     ],
     "2026-12-12": [
+      {
+        "start": "09:15",
+        "end": "09:30",
+        "title": "Inizia a partire → stampa fototessera",
+        "cal": "camlendar"
+      },
+      {
+        "start": "09:30",
+        "end": "10:00",
+        "title": "Stampare la fototessera",
+        "cal": "camlendar"
+      },
       {
         "start": "10:30",
         "end": "11:30",
