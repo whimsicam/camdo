@@ -1,92 +1,6 @@
 {
-  "updated": "2026-12-11T18:56:28+01:00",
+  "updated": "2026-12-12T01:56:00+01:00",
   "days": {
-    "2026-12-11": [
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:00",
-        "end": "11:00",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:15",
-        "end": "11:30",
-        "title": "Scrivere a Emanuela",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:30",
-        "end": "13:45",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "15:00",
-        "end": "16:00",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:35",
-        "end": "18:05",
-        "title": "Inizia a partire → treno per Rivarolo",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:15",
-        "end": "21:14",
-        "title": "Milano Centrale → Rivarolo Canavese",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:20",
-        "end": "18:35",
-        "title": "Formazione fantacalcio",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:35",
-        "end": "18:50",
-        "title": "Completare il trasferimento Scalable",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:50",
-        "end": "19:35",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "19:35",
-        "end": "20:05",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "22:15",
-        "end": "23:15",
-        "title": "CAM's Elevn: prossima cosa della lista",
-        "cal": "camlendar"
-      },
-      {
-        "start": "23:30",
-        "end": "00:00",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-12": [
       {
         "start": "09:15",
@@ -98,6 +12,12 @@
         "start": "09:30",
         "end": "10:00",
         "title": "Stampare la fototessera",
+        "cal": "camlendar"
+      },
+      {
+        "start": "10:00",
+        "end": "10:15",
+        "title": "Scrivere a Emanuela",
         "cal": "camlendar"
       },
       {
@@ -122,6 +42,12 @@
         "start": "18:00",
         "end": "18:30",
         "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:30",
+        "end": "19:30",
+        "title": "CAM's Elevn: prossima cosa della lista",
         "cal": "camlendar"
       },
       {
@@ -167,6 +93,12 @@
         "end": "21:00",
         "title": "CAM's Elevn: prossima cosa della lista",
         "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:30",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
       }
     ],
     "2026-12-14": [
@@ -186,6 +118,18 @@
         "start": "13:30",
         "end": "13:40",
         "title": "Scrivi a Federica (Cina Pokémon)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:00",
+        "end": "19:00",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:45",
+        "end": "22:15",
+        "title": "Lettura (30 min)",
         "cal": "camlendar"
       }
     ],
@@ -209,9 +153,21 @@
         "cal": "camlendar"
       },
       {
+        "start": "20:30",
+        "end": "21:45",
+        "title": "Palestra (a casa)",
+        "cal": "camlendar"
+      },
+      {
         "start": "21:00",
         "end": "21:05",
         "title": "Bagnare le piante",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:45",
+        "end": "22:30",
+        "title": "Poker: le basi",
         "cal": "camlendar"
       }
     ],
@@ -233,6 +189,12 @@
         "end": "20:55",
         "title": "Inizia a partire – Cinema Colosseo",
         "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "22:00",
+        "title": "(O.V.) Dune - Parte Tre",
+        "cal": "camlendar"
       }
     ],
     "2026-12-17": [
@@ -252,6 +214,38 @@
         "start": "10:00",
         "end": "10:20",
         "title": "Aggiornamento CAM Cash",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      },
+      {
+        "start": "13:00",
+        "end": "13:05",
+        "title": "Soldi valigia Caterina (30 €)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:00",
+        "end": "14:05",
+        "title": "Bagnare le piante",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:00",
+        "end": "14:20",
+        "title": "Cambio lenzuola",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:30",
+        "end": "17:45",
+        "title": "Formazione fantacalcio",
         "cal": "camlendar"
       }
     ]
