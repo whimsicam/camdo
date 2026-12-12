@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:56:00+01:00",
+  "updated": "2026-12-12T03:20:39+01:00",
   "days": {
     "2026-12-12": [
       {
@@ -188,12 +188,6 @@
         "start": "20:35",
         "end": "20:55",
         "title": "Inizia a partire – Cinema Colosseo",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "22:00",
-        "title": "(O.V.) Dune - Parte Tre",
         "cal": "camlendar"
       }
     ],
