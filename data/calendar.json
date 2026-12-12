@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:20:39+01:00",
+  "updated": "2026-12-12T20:04:27+01:00",
   "days": {
     "2026-12-12": [
       {
@@ -48,12 +48,6 @@
         "start": "18:30",
         "end": "19:30",
         "title": "CAM's Elevn: prossima cosa della lista",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "23:15",
-        "title": "Film della settimana",
         "cal": "camlendar"
       }
     ],
