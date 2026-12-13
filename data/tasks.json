@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:04:15+01:00",
+  "updated": "2026-12-13T01:56:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -345,16 +345,16 @@
       "id": "t_20261205_43",
       "title": "CAM's Elevn: prossima cosa della lista",
       "tag": "projects",
-      "date": "2026-12-12",
-      "block": "18:30",
-      "eventId": "84hlpobc5nj3smn4oqrv95rk9s",
+      "date": "2026-12-17",
+      "block": "18:00",
+      "eventId": "kj0h8qi11f92hp375bthlc7j98",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": "",
-      "slips": 2
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261206_41",
@@ -405,16 +405,16 @@
       "id": "t_20261207_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-12",
-      "block": "10:30",
-      "eventId": "b864919jou7o6o1g3i23c7j6hs",
+      "date": "2026-12-16",
+      "block": "18:00",
+      "eventId": "lpfkr6b2cnfveek4n6q2in0esg",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261207_43",
@@ -435,15 +435,16 @@
       "id": "t_20261208_42",
       "title": "Poker: pratica",
       "tag": "personale",
-      "date": "2026-12-12",
-      "block": "11:45",
-      "eventId": "tb2em7v14o8cod5iirkpef9n7o",
+      "date": "2026-12-14",
+      "block": "22:15",
+      "eventId": "f5schh54f4eqq997m69ed34ve4",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261208_43",
@@ -561,15 +562,16 @@
       "id": "t_20261211_43",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-12",
-      "block": "18:00",
-      "eventId": "q7740plnuia9m3i9vaaekltmpk",
+      "date": "2026-12-17",
+      "block": "21:45",
+      "eventId": "0gp5d2f11hh4pd1mc95q3k4l6k",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T11:06:00+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261211_44",

@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-12T20:04:27+01:00",
+  "updated": "2026-12-13T01:56:00+01:00",
   "days": {
-    "2026-12-12": [
-      {
-        "start": "09:15",
-        "end": "09:30",
-        "title": "Inizia a partire → stampa fototessera",
-        "cal": "camlendar"
-      },
-      {
-        "start": "09:30",
-        "end": "10:00",
-        "title": "Stampare la fototessera",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:00",
-        "end": "10:15",
-        "title": "Scrivere a Emanuela",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:30",
-        "end": "11:30",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:45",
-        "end": "12:30",
-        "title": "Poker: pratica",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:30",
-        "end": "17:30",
-        "title": "Pokémon Go con tuo cugino (forse)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "18:30",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:30",
-        "end": "19:30",
-        "title": "CAM's Elevn: prossima cosa della lista",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-13": [
       {
         "start": "09:00",
@@ -125,6 +75,12 @@
         "end": "22:15",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
+      },
+      {
+        "start": "22:15",
+        "end": "23:00",
+        "title": "Poker: pratica",
+        "cal": "camlendar"
       }
     ],
     "2026-12-15": [
@@ -179,9 +135,21 @@
         "cal": "camlendar"
       },
       {
+        "start": "18:00",
+        "end": "19:00",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
+      {
         "start": "20:35",
         "end": "20:55",
         "title": "Inizia a partire – Cinema Colosseo",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "22:00",
+        "title": "(O.V.) Dune - Parte Tre",
         "cal": "camlendar"
       }
     ],
@@ -202,6 +170,18 @@
         "start": "10:00",
         "end": "10:20",
         "title": "Aggiornamento CAM Cash",
+        "cal": "camlendar"
+      },
+      {
+        "start": "18:00",
+        "end": "19:00",
+        "title": "CAM's Elevn: prossima cosa della lista",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:45",
+        "end": "22:15",
+        "title": "Lettura (30 min)",
         "cal": "camlendar"
       }
     ],
@@ -236,6 +216,7 @@
         "title": "Formazione fantacalcio",
         "cal": "camlendar"
       }
-    ]
+    ],
+    "2026-12-19": []
   }
 }
