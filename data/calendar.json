@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:55:00+01:00",
+  "updated": "2026-12-14T10:33:00+01:00",
   "days": {
     "2026-12-14": [
       {
@@ -15,15 +15,33 @@
         "cal": "camlendar"
       },
       {
+        "start": "12:00",
+        "end": "12:10",
+        "title": "Scrivere alla mamma di Caterina (compleanno)",
+        "cal": "camlendar"
+      },
+      {
         "start": "13:30",
         "end": "13:40",
         "title": "Scrivi a Federica (Cina Pokémon)",
         "cal": "camlendar"
       },
       {
+        "start": "13:35",
+        "end": "14:05",
+        "title": "Caffè con Ema",
+        "cal": "camlendar"
+      },
+      {
         "start": "18:00",
         "end": "19:00",
         "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:10",
+        "title": "Mandare foto calendario Vitto",
         "cal": "camlendar"
       },
       {
