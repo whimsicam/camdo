@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:55:00+01:00",
+  "updated": "2026-12-15T15:39:15+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -430,21 +430,6 @@
       "by": "claude",
       "note": "",
       "slips": 2
-    },
-    {
-      "id": "t_20261208_43",
-      "title": "Lettura (30 min)",
-      "tag": "personale",
-      "date": "2026-12-15",
-      "block": "23:00",
-      "eventId": "rpauftupsnquov0j617glujchs",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-04T18:16:41+01:00",
-      "by": "claude",
-      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 4
     },
     {
       "id": "t_20261208_45",
