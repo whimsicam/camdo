@@ -1,62 +1,6 @@
 {
-  "updated": "2026-12-15T12:17:49+01:00",
+  "updated": "2026-12-16T01:55:00+01:00",
   "days": {
-    "2026-12-15": [
-      {
-        "start": "09:00",
-        "end": "09:25",
-        "title": "Esci di casa",
-        "cal": "camlendar"
-      },
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:00",
-        "end": "14:00",
-        "title": "Guanti da sci da Decathlon",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "19:00",
-        "title": "CAM's Elevn: prossima cosa della lista",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:30",
-        "end": "21:45",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "21:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:45",
-        "end": "22:30",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "22:30",
-        "end": "23:00",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "23:00",
-        "end": "23:30",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-16": [
       {
         "start": "09:00",
@@ -80,6 +24,12 @@
         "start": "20:35",
         "end": "20:55",
         "title": "Inizia a partire – Cinema Colosseo",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "22:00",
+        "title": "(O.V.) Dune - Parte Tre",
         "cal": "camlendar"
       }
     ],
@@ -106,6 +56,12 @@
         "start": "18:00",
         "end": "19:00",
         "title": "CAM's Elevn: prossima cosa della lista",
+        "cal": "camlendar"
+      },
+      {
+        "start": "20:30",
+        "end": "21:45",
+        "title": "Palestra (a casa)",
         "cal": "camlendar"
       },
       {
@@ -141,6 +97,12 @@
         "cal": "camlendar"
       },
       {
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Guanti da sci da Decathlon",
+        "cal": "camlendar"
+      },
+      {
         "start": "13:00",
         "end": "13:05",
         "title": "Soldi valigia Caterina (30 €)",
@@ -156,6 +118,24 @@
         "start": "14:00",
         "end": "14:20",
         "title": "Cambio lenzuola",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:30",
+        "end": "15:30",
+        "title": "CAM's Elevn: prossima cosa della lista",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:30",
+        "end": "16:15",
+        "title": "Poker: le basi",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:15",
+        "end": "16:45",
+        "title": "Lettura (30 min)",
         "cal": "camlendar"
       },
       {
@@ -190,6 +170,26 @@
         "start": "12:00",
         "end": "12:30",
         "title": "Comune di Rivarolo: rinnovo carta d'identità",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "start": "09:00",
+        "end": "09:25",
+        "title": "Esci di casa",
+        "cal": "camlendar"
+      },
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:05",
+        "title": "Bagnare le piante",
         "cal": "camlendar"
       }
     ]
