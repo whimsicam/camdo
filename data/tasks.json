@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:55:00+01:00",
+  "updated": "2026-12-17T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -390,16 +390,16 @@
       "id": "t_20261207_41",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-16",
-      "block": "18:00",
-      "eventId": "lpfkr6b2cnfveek4n6q2in0esg",
+      "date": "2026-12-18",
+      "block": "12:00",
+      "eventId": "pcav8946f6ov7acpa46our91l0",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": "",
-      "slips": 2
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261207_43",
