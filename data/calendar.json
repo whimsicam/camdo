@@ -1,92 +1,6 @@
 {
-  "updated": "2026-12-18T08:56:55+01:00",
+  "updated": "2026-12-19T00:29:11+01:00",
   "days": {
-    "2026-12-18": [
-      {
-        "start": "09:30",
-        "end": "09:50",
-        "title": "Chronicam + Analyticam",
-        "cal": "camlendar"
-      },
-      {
-        "start": "10:00",
-        "end": "11:00",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:00",
-        "end": "12:00",
-        "title": "Guanti da sci da Decathlon",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:00",
-        "end": "13:00",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:00",
-        "end": "13:05",
-        "title": "Soldi valigia Caterina (30 €)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:05",
-        "end": "13:20",
-        "title": "Scrivere a Federica + foto calendario a Vitto",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:20",
-        "title": "Cambio lenzuola",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:30",
-        "end": "15:30",
-        "title": "CAM's Elevn: prossima cosa della lista",
-        "cal": "camlendar"
-      },
-      {
-        "start": "15:30",
-        "end": "16:15",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "16:15",
-        "end": "16:45",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:30",
-        "end": "17:45",
-        "title": "Formazione fantacalcio",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:45",
-        "end": "18:30",
-        "title": "Poker: pratica",
-        "cal": "camlendar"
-      },
-      {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Palestra (a casa)",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-19": [
       {
         "start": "10:00",
@@ -185,6 +99,26 @@
         "start": "09:30",
         "end": "10:30",
         "title": "Visita medica rinnovo patente",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "start": "09:30",
+        "end": "09:50",
+        "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      },
+      {
+        "start": "14:00",
+        "end": "14:05",
+        "title": "Bagnare le piante",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:30",
+        "end": "17:45",
+        "title": "Formazione fantacalcio",
         "cal": "camlendar"
       }
     ]
