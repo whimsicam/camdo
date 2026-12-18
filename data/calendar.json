@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:54:22+01:00",
+  "updated": "2026-12-18T08:56:55+01:00",
   "days": {
     "2026-12-18": [
       {
@@ -139,6 +139,12 @@
         "start": "09:30",
         "end": "09:50",
         "title": "Chronicam + Analyticam",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:00",
+        "end": "16:30",
+        "title": "MORLETTO Carlo Alberto - Valuation - Colloquio HR",
         "cal": "camlendar"
       },
       {
