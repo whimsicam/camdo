@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:55:00+01:00",
+  "updated": "2026-12-18T01:54:22+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -345,16 +345,16 @@
       "id": "t_20261205_43",
       "title": "CAM's Elevn: prossima cosa della lista",
       "tag": "projects",
-      "date": "2026-12-17",
-      "block": "18:00",
-      "eventId": "kj0h8qi11f92hp375bthlc7j98",
+      "date": "2026-12-19",
+      "block": "10:00",
+      "eventId": "g2t0snf12l325bc641q2v9040s",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 3
+      "slips": 4
     },
     {
       "id": "t_20261206_41",
@@ -420,16 +420,16 @@
       "id": "t_20261208_42",
       "title": "Poker: pratica",
       "tag": "personale",
-      "date": "2026-12-17",
-      "block": "22:30",
-      "eventId": "kklirp4kk345qigevil5058ri8",
+      "date": "2026-12-18",
+      "block": "17:45",
+      "eventId": "6lv061igeck30ht84u3rfrev8s",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
-      "note": "",
-      "slips": 2
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261208_45",
@@ -490,16 +490,16 @@
       "id": "t_20261209_41",
       "title": "Scrivere a Federica (Cina Pokémon)",
       "tag": "personale",
-      "date": "2026-12-17",
-      "block": "22:15",
-      "eventId": "pn0d7d5efb887gsc79aund9pk0",
+      "date": "2026-12-18",
+      "block": "13:05",
+      "eventId": "uj96o76qujf44ursobqsjk5050",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-09T11:45:00+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261211_41",
@@ -535,31 +535,31 @@
       "id": "t_20261211_43",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-17",
-      "block": "21:45",
-      "eventId": "0gp5d2f11hh4pd1mc95q3k4l6k",
+      "date": "2026-12-19",
+      "block": "11:00",
+      "eventId": "anmthmlm17uls34kc6hnd28s68",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T11:06:00+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261211_44",
       "title": "Palestra (a casa)",
       "tag": "personale",
-      "date": "2026-12-17",
-      "block": "20:30",
-      "eventId": "86djbu8uafmrmtnn0785s7k860",
+      "date": "2026-12-18",
+      "block": "19:00",
+      "eventId": "kc5k5sjo6p8ua2tqf96rh4o1sk",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T11:31:00+01:00",
       "by": "claude",
-      "note": "",
-      "slips": 2
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 3
     },
     {
       "id": "t_20261211_45",
@@ -621,16 +621,16 @@
       "id": "t_20261214_c2",
       "title": "Mandare foto calendario Vitto",
       "tag": "personale",
-      "date": "2026-12-17",
-      "block": "22:15",
-      "eventId": "pn0d7d5efb887gsc79aund9pk0",
+      "date": "2026-12-18",
+      "block": "13:05",
+      "eventId": "uj96o76qujf44ursobqsjk5050",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-14T10:33:00+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     }
   ]
 }
