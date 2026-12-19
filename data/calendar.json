@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:29:11+01:00",
+  "updated": "2026-12-19T01:58:00+01:00",
   "days": {
     "2026-12-19": [
       {
@@ -13,9 +13,64 @@
         "end": "11:30",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
+      },
+      {
+        "start": "11:30",
+        "end": "11:45",
+        "title": "Soldi valigia Caterina + scrivere a Federica + foto calendario a Vitto",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:00",
+        "end": "13:00",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Guanti da sci da Decathlon",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:30",
+        "end": "17:15",
+        "title": "Poker: le basi",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:30",
+        "end": "18:30",
+        "title": "Palestra (a casa)",
+        "cal": "camlendar"
       }
     ],
-    "2026-12-20": [],
+    "2026-12-20": [
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
+      {
+        "start": "11:30",
+        "end": "12:30",
+        "title": "CAM's Elevn: prossima cosa della lista",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:00",
+        "end": "15:45",
+        "title": "Poker: pratica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:00",
+        "end": "16:30",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      }
+    ],
     "2026-12-21": [
       {
         "start": "09:00",
