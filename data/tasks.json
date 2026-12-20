@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:02:26+01:00",
+  "updated": "2026-12-20T18:02:28+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -542,6 +542,21 @@
       "createdAt": "2026-12-14T10:33:00+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_20261209_41",
+      "title": "Scrivere a Federica (Cina Pokémon)",
+      "tag": "personale",
+      "date": "2026-12-20",
+      "block": "12:30",
+      "eventId": "r78ah04ld7eol508b4h4vm9rac",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-09T11:45:00+01:00",
+      "by": "claude",
+      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
+      "slips": 4
     }
   ]
 }
