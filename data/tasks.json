@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:02:19+01:00",
+  "updated": "2026-12-20T18:02:22+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -311,21 +311,6 @@
       "by": "claude",
       "note": "prima della spesa ⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
       "slips": 3
-    },
-    {
-      "id": "t_20261205_43",
-      "title": "CAM's Elevn: prossima cosa della lista",
-      "tag": "projects",
-      "date": "2026-12-20",
-      "block": "18:30",
-      "eventId": "snni61a52vbshtlkpj78vd5aig",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-04T18:16:41+01:00",
-      "by": "claude",
-      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 5
     },
     {
       "id": "t_20261206_41",
