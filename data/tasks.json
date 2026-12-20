@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:58:00+01:00",
+  "updated": "2026-12-20T18:02:09+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -209,21 +209,6 @@
       "createdAt": "2026-12-03T11:40:00+01:00",
       "by": "claude",
       "note": "fatto: consegna documenti lun 21/12, visita medica gio 24/12 mattina"
-    },
-    {
-      "id": "t_20261204_25",
-      "title": "Chiedere a Caterina i soldi della valigia (30 €)",
-      "tag": "personale",
-      "date": "2026-12-20",
-      "block": "12:30",
-      "eventId": "r78ah04ld7eol508b4h4vm9rac",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-03T11:40:00+01:00",
-      "by": "claude",
-      "note": "",
-      "slips": 2
     },
     {
       "id": "t_20261204_26",
