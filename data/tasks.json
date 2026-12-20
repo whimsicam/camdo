@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:02:11+01:00",
+  "updated": "2026-12-20T18:02:19+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -587,21 +587,6 @@
       "createdAt": "2026-12-14T10:33:00+01:00",
       "by": "claude",
       "note": ""
-    },
-    {
-      "id": "t_20261214_c2",
-      "title": "Mandare foto calendario Vitto",
-      "tag": "personale",
-      "date": "2026-12-20",
-      "block": "12:30",
-      "eventId": "r78ah04ld7eol508b4h4vm9rac",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-14T10:33:00+01:00",
-      "by": "claude",
-      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 4
     }
   ]
 }
