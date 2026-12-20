@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:02:22+01:00",
+  "updated": "2026-12-20T18:02:24+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -464,21 +464,6 @@
       "date": "2026-12-20",
       "block": "16:00",
       "eventId": "nmo1v2cruu398heuektt2kv4vk",
-      "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
-      "createdAt": "2026-12-11T10:48:29+01:00",
-      "by": "claude",
-      "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 3
-    },
-    {
-      "id": "t_20261211_42",
-      "title": "CAM's Elevn: prossima cosa della lista",
-      "tag": "projects",
-      "date": "2026-12-20",
-      "block": "11:30",
-      "eventId": "7bnlm8mrdi4qpnlfeo08e95ui4",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
