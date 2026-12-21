@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:01:01+01:00",
+  "updated": "2026-12-21T18:36:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -585,6 +585,20 @@
       "createdAt": "2026-12-21T14:15:00+01:00",
       "by": "claude",
       "note": "Comune di Rivarolo, al mattino prima di partire"
+    },
+    {
+      "id": "t_20261221_c3",
+      "title": "Completare profilo Mediobanca",
+      "tag": "personale",
+      "date": "2026-12-22",
+      "block": "22:30",
+      "eventId": "g47eqj97maps0ct2vga83h1hpk",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-21T18:36:00+01:00",
+      "by": "claude",
+      "note": "dopo cena"
     }
   ]
 }

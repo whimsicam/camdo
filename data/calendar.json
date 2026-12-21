@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:01:38+01:00",
+  "updated": "2026-12-21T18:36:00+01:00",
   "days": {
     "2026-12-21": [
       {
@@ -56,6 +56,12 @@
         "start": "21:00",
         "end": "21:05",
         "title": "Bagnare le piante",
+        "cal": "camlendar"
+      },
+      {
+        "start": "22:30",
+        "end": "23:15",
+        "title": "Completare profilo Mediobanca",
         "cal": "camlendar"
       }
     ],
