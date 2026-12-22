@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:31:59+01:00",
+  "updated": "2026-12-22T22:45:27+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -764,6 +764,20 @@
       "createdAt": "2026-12-22T22:31:59+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_20261222_p1",
+      "title": "Cam's eleven (poker)",
+      "tag": "personale",
+      "date": "2026-12-22",
+      "block": "22:45",
+      "eventId": "j4ikiq7vm2bfvp4u9ltnggi37o",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-22T22:45:27+01:00",
+      "by": "claude",
+      "note": "30 min"
     }
   ]
 }
