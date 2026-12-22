@@ -764,6 +764,20 @@
       "createdAt": "2026-12-22T22:31:59+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_prova",
+      "title": "prova tecnica",
+      "tag": "personale",
+      "date": "2027-03-01",
+      "block": "03:00",
+      "eventId": "f696pg3knanqcmep98ph4qu9tg",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-22T22:31:59+01:00",
+      "by": "claude",
+      "note": ""
     }
   ]
 }
