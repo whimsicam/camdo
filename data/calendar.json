@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:16:00+01:00",
+  "updated": "2026-12-22T22:21:18+01:00",
   "days": {
     "2026-12-22": [
       {
@@ -31,7 +31,7 @@
       {
         "start": "18:00",
         "end": "19:00",
-        "title": "Poker: pratica",
+        "title": "Cam's eleven (poker): pratica",
         "cal": "camlendar"
       },
       {
@@ -43,7 +43,7 @@
       {
         "start": "22:15",
         "end": "23:15",
-        "title": "Poker: le basi",
+        "title": "Cam's eleven (poker): le basi",
         "cal": "camlendar"
       }
     ],
@@ -75,6 +75,12 @@
         "start": "12:00",
         "end": "12:10",
         "title": "Rinnovo abbonamento ATM",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:45",
+        "title": "Guardare e aggiustare il decoder TV",
         "cal": "camlendar"
       }
     ],

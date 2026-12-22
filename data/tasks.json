@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:16:13+01:00",
+  "updated": "2026-12-22T22:21:18+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -329,7 +329,7 @@
     },
     {
       "id": "t_20261206_42",
-      "title": "Poker: le basi",
+      "title": "Cam's eleven (poker): le basi",
       "tag": "personale",
       "date": "2026-12-23",
       "block": "22:15",
@@ -374,7 +374,7 @@
     },
     {
       "id": "t_20261208_42",
-      "title": "Poker: pratica",
+      "title": "Cam's eleven (poker): pratica",
       "tag": "personale",
       "date": "2026-12-23",
       "block": "18:00",
@@ -610,6 +610,20 @@
       "createdAt": "2026-12-22T22:16:11+01:00",
       "by": "cam",
       "note": ""
+    },
+    {
+      "id": "t_20261227_01",
+      "title": "Guardare e aggiustare il decoder TV",
+      "tag": "personale",
+      "date": "2026-12-27",
+      "block": "21:00",
+      "eventId": "bjorl7rj0i679j4d5ptbplmflo",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-22T22:21:18+01:00",
+      "by": "claude",
+      "note": "dopo cena"
     }
   ]
 }
