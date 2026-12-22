@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:21:09+01:00",
+  "updated": "2026-12-22T21:21:11+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -579,8 +579,8 @@
       "block": "22:30",
       "eventId": "g47eqj97maps0ct2vga83h1hpk",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-22T21:21:09+01:00",
       "createdAt": "2026-12-21T18:36:00+01:00",
       "by": "claude",
       "note": "dopo cena"
@@ -593,8 +593,8 @@
       "block": "22:15",
       "eventId": "1mshl80ag7brchei56bhvq8qs4",
       "cal": "camlendar",
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-22T21:21:10+01:00",
       "createdAt": "2026-12-21T23:17:00+01:00",
       "by": "claude",
       "note": "entro il 23/12"
