@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-22T22:45:27+01:00",
+  "updated": "2026-12-23T00:45:23+01:00",
   "days": {
-    "2026-12-22": [
-      {
-        "start": "16:00",
-        "end": "16:30",
-        "title": "MORLETTO Carlo Alberto - Valuation - Colloquio HR",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "19:00",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "21:05",
-        "title": "Bagnare le piante",
-        "cal": "camlendar"
-      },
-      {
-        "start": "22:45",
-        "end": "23:15",
-        "title": "Cam's eleven (poker)",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-23": [
       {
         "start": "18:00",
@@ -120,6 +94,32 @@
         "start": "15:00",
         "end": "17:00",
         "title": "Studio (CAM Study): valore terminale e reverse DCF",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "start": "09:30",
+        "end": "09:45",
+        "title": "Chiamare Comune: carta d'identità pronta?",
+        "cal": "camlendar"
+      },
+      {
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Studio (CAM Study): ripasso dei punti deboli",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00",
+        "title": "Studio (CAM Study): prova di colloquio valutazione",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "21:05",
+        "title": "Bagnare le piante",
         "cal": "camlendar"
       }
     ]
