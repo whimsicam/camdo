@@ -71,19 +71,18 @@ def build_days(events_by_cal, today):
             if e.get("status") == "cancelled" or "dateTime" not in e.get("start", {}):
                 continue
             start, end = local(e["start"]["dateTime"]), local(e["end"]["dateTime"])
-            day = start.date().isoformat()
-            if day not in days:
-                continue
-            if end.date() != start.date():
-                end_str = "24:00"
-            else:
-                end_str = end.strftime("%H:%M")
-            days[day].append({
-                "start": start.strftime("%H:%M"),
-                "end": end_str,
-                "title": clean_title(e.get("summary")),
-                "cal": cal,
-            })
+            # un evento su più giorni (es. Capodanno) compare in ognuno
+            for day in days:
+                d0 = datetime.combine(datetime.fromisoformat(day).date(), datetime.min.time(), TZ)
+                d1 = d0 + timedelta(days=1)
+                if start >= d1 or end <= d0:
+                    continue
+                days[day].append({
+                    "start": start.strftime("%H:%M") if start >= d0 else "00:00",
+                    "end": end.strftime("%H:%M") if end < d1 else "24:00",
+                    "title": clean_title(e.get("summary")),
+                    "cal": cal,
+                })
     for blocks in days.values():
         blocks.sort(key=lambda b: (b["start"], b["end"]))
     return days

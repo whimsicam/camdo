@@ -5,6 +5,8 @@ Per ogni blocco (task con `eventId`) le cui cose sono tutte fatte:
 - blocco non ancora iniziato  -> l'evento viene cancellato;
 - blocco in corso             -> l'evento finisce adesso (resta il tempo usato);
 - blocco già finito           -> non si tocca (resta come storico).
+Stessa cosa per i blocchi delle cose eliminate dall'app senza averle fatte
+(le trova confrontando data/tasks.json con le sue versioni degli ultimi giorni).
 Aggiorna di conseguenza data/calendar.json.
 
 Variabili d'ambiente: GOOGLE_SA_KEY (JSON della chiave del service account),
@@ -12,6 +14,7 @@ CAL_WORK e CAL_CAMLENDAR (ID dei calendari).
 """
 import json
 import os
+import subprocess
 from datetime import datetime, timedelta
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -23,6 +26,36 @@ TZ = ZoneInfo("Europe/Rome")
 API = "https://www.googleapis.com/calendar/v3/calendars/{cal}/events/{ev}"
 TASKS = "data/tasks.json"
 CALENDAR = "data/calendar.json"
+HISTORY = "3.days"
+
+
+def past_versions():
+    """Le versioni di tasks.json degli ultimi giorni, dalla più recente."""
+    out = subprocess.run(["git", "log", f"--since={HISTORY}", "--format=%H", "--", TASKS],
+                         capture_output=True, text=True, check=True).stdout.split()
+    for c in out:
+        r = subprocess.run(["git", "show", f"{c}:{TASKS}"], capture_output=True, text=True)
+        try:
+            yield json.loads(r.stdout)["tasks"]
+        except (ValueError, KeyError):
+            continue
+
+
+def deleted_blocks(tasks, versions):
+    """Blocchi (cal, eventId) di cose eliminate mentre erano ancora da fare,
+    che nessuna cosa rimasta usa più. Conta solo l'ultima versione di ogni cosa."""
+    ids = {t["id"] for t in tasks}
+    used = {t["eventId"] for t in tasks if t.get("eventId")}
+    seen, blocks = set(), []
+    for version in versions:
+        for t in version:
+            if t["id"] in ids or t["id"] in seen:
+                continue
+            seen.add(t["id"])
+            key = (t.get("cal", "work"), t.get("eventId"))
+            if key[1] and not t.get("done") and key[1] not in used and key not in blocks:
+                blocks.append(key)
+    return blocks
 
 
 def main():
@@ -39,10 +72,13 @@ def main():
         if t.get("eventId"):
             groups.setdefault((t.get("cal", "work"), t["eventId"]), []).append(t)
 
+    to_free = [key for key, group in groups.items() if all(t["done"] for t in group)]
+    to_free += deleted_blocks(tasks, past_versions())
+
     now = datetime.now(TZ)
     changes = {}  # (date, start, cal) -> nuova fine "HH:MM" oppure None (rimosso)
-    for (cal, ev), group in groups.items():
-        if not all(t["done"] for t in group) or cal not in cal_ids:
+    for cal, ev in to_free:
+        if cal not in cal_ids:
             continue
         url = API.format(cal=quote(cal_ids[cal], safe=""), ev=quote(ev, safe=""))
         r = s.get(url)

@@ -1,4 +1,4 @@
-name: Libera i blocchi delle cose fatte
+name: Libera i blocchi delle cose fatte o eliminate
 
 on:
   push:
@@ -18,10 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # serve la storia di tasks.json per vedere le cose eliminate
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -q google-auth requests
+      - run: sleep 10 && git pull -q --rebase origin main   # lascia il tempo per "annulla"
       - run: python scripts/libera_blocchi.py
         env:
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
