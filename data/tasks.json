@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:21:11+01:00",
+  "updated": "2026-12-22T22:15:42+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -598,6 +598,18 @@
       "createdAt": "2026-12-21T23:17:00+01:00",
       "by": "claude",
       "note": "entro il 23/12"
+    },
+    {
+      "id": "t_20261222_um31k",
+      "title": "Leggere (25 minuti)",
+      "tag": "",
+      "date": "2026-12-22",
+      "block": null,
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-22T22:15:42+01:00",
+      "by": "cam",
+      "note": ""
     }
   ]
 }
