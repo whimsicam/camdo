@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-21T23:17:00+01:00",
+  "updated": "2026-12-22T01:55:00+01:00",
   "days": {
-    "2026-12-21": [
-      {
-        "start": "11:30",
-        "end": "12:00",
-        "title": "Scuola guida: documenti rinnovo patente",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:00",
-        "end": "12:30",
-        "title": "Comune di Rivarolo: rinnovo carta d'identità",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:00",
-        "end": "18:05",
-        "title": "Studio (CAM Study) – recupero",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:45",
-        "end": "22:15",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "22:15",
-        "end": "23:15",
-        "title": "Poker: le basi",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-22": [
       {
         "start": "16:00",
@@ -83,6 +51,12 @@
         "end": "22:15",
         "title": "Lettura (30 min)",
         "cal": "camlendar"
+      },
+      {
+        "start": "22:15",
+        "end": "23:15",
+        "title": "Poker: le basi",
+        "cal": "camlendar"
       }
     ],
     "2026-12-24": [
@@ -115,6 +89,7 @@
         "title": "Rinnovo abbonamento ATM",
         "cal": "camlendar"
       }
-    ]
+    ],
+    "2026-12-28": []
   }
 }
