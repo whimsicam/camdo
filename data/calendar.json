@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T00:45:23+01:00",
+  "updated": "2026-12-23T01:55:00+01:00",
   "days": {
     "2026-12-23": [
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Studio (CAM Study) – recupero",
+        "cal": "camlendar"
+      },
       {
         "start": "18:00",
         "end": "19:00",
