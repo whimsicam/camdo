@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:26:18+01:00",
+  "updated": "2026-12-23T12:26:20+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -335,8 +335,8 @@
       "block": "22:15",
       "eventId": "h0u2j1nbc5nmji3qgq7fsr8t2o",
       "cal": "camlendar",
-      "done": true,
-      "doneAt": "2026-12-23T12:26:17+01:00",
+      "done": false,
+      "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
