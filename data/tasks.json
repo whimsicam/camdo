@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:11:51+01:00",
+  "updated": "2026-12-23T20:15:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -344,9 +344,9 @@
     },
     {
       "id": "t_20261207_41",
-      "title": "Studio (CAM Study) 1/3",
+      "title": "Studio (CAM Study): recupero 1/2",
       "tag": "personale",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "block": "14:00",
       "eventId": "e5e4e9ldgmmbmve889ugmdb0mc",
       "cal": "camlendar",
@@ -355,7 +355,7 @@
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 6
+      "slips": 7
     },
     {
       "id": "t_20261207_43",
@@ -823,21 +823,22 @@
     },
     {
       "id": "t_20261223_c4",
-      "title": "Studio (CAM Study) 2/3",
+      "title": "Studio (CAM Study): recupero 2/2",
       "tag": "personale",
-      "date": "2026-12-23",
-      "block": "19:00",
+      "date": "2026-12-24",
+      "block": "17:15",
       "eventId": "8mfr13lnsu9e4pdklqnjs2r4gs",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261223_c5",
-      "title": "Studio (CAM Study) 3/3",
+      "title": "Studio (CAM Study)",
       "tag": "personale",
       "date": "2026-12-23",
       "block": "21:00",
