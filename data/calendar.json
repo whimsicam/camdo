@@ -1,29 +1,53 @@
 {
-  "updated": "2026-12-23T01:55:00+01:00",
+  "updated": "2026-12-23T13:50:00+01:00",
   "days": {
     "2026-12-23": [
       {
-        "start": "10:00",
-        "end": "11:00",
-        "title": "Studio (CAM Study) – recupero",
+        "start": "14:00",
+        "end": "15:30",
+        "title": "Studio (CAM Study) 1/3",
         "cal": "camlendar"
       },
       {
-        "start": "18:00",
+        "start": "15:30",
+        "end": "16:00",
+        "title": "Vertical: vedere il regalo di papi",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:00",
+        "end": "16:30",
+        "title": "Spesa veloce per stasera",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:30",
         "end": "19:00",
-        "title": "Cam's eleven (poker): pratica",
+        "title": "Albero di Natale + pulizie",
         "cal": "camlendar"
       },
       {
-        "start": "21:45",
-        "end": "22:15",
-        "title": "Lettura (30 min)",
+        "start": "19:00",
+        "end": "20:00",
+        "title": "Studio (CAM Study) 2/3",
         "cal": "camlendar"
       },
       {
-        "start": "22:15",
+        "start": "21:00",
+        "end": "22:30",
+        "title": "Studio (CAM Study) 3/3",
+        "cal": "camlendar"
+      },
+      {
+        "start": "22:30",
         "end": "23:15",
-        "title": "Cam's eleven (poker): le basi",
+        "title": "Regalo Emma: organizzarlo con Claude",
+        "cal": "camlendar"
+      },
+      {
+        "start": "23:15",
+        "end": "23:45",
+        "title": "Lettura (30 min)",
         "cal": "camlendar"
       }
     ],
@@ -32,6 +56,30 @@
         "start": "11:00",
         "end": "12:00",
         "title": "Visita medica rinnovo patente",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:15",
+        "end": "13:15",
+        "title": "Spesa per la vigilia",
+        "cal": "camlendar"
+      },
+      {
+        "start": "15:30",
+        "end": "15:45",
+        "title": "Impacchettare il regalo di Manu",
+        "cal": "camlendar"
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Cam's eleven (poker): le basi",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:30",
+        "end": "21:00",
+        "title": "Cucinare per la vigilia",
         "cal": "camlendar"
       }
     ],
@@ -60,6 +108,12 @@
         "start": "15:00",
         "end": "17:00",
         "title": "Studio (CAM Study): IFRS e qualità degli utili",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:00",
+        "end": "22:00",
+        "title": "Cam's eleven (poker): pratica",
         "cal": "camlendar"
       }
     ],
