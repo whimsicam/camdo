@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:15:00+01:00",
+  "updated": "2026-12-24T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -446,16 +446,16 @@
       "id": "t_20261211_41",
       "title": "Lettura (30 min)",
       "tag": "personale",
-      "date": "2026-12-23",
-      "block": "23:15",
-      "eventId": "dg9h4j7cjbrpapgc7995qht7bg",
+      "date": "2026-12-25",
+      "block": "21:00",
+      "eventId": "44dbajve8hmqis8u37cfb6kq9c",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-11T10:48:29+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 4
+      "slips": 5
     },
     {
       "id": "t_20261211_43",
@@ -840,29 +840,31 @@
       "id": "t_20261223_c5",
       "title": "Studio (CAM Study)",
       "tag": "personale",
-      "date": "2026-12-23",
-      "block": "21:00",
-      "eventId": "hr86tc20tslnqmfquq29bpert4",
+      "date": "2026-12-25",
+      "block": "10:00",
+      "eventId": "um2essgpgsoelvbepkc41ma1u4",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
-      "note": ""
+      "note": "",
+      "slips": 1
     },
     {
       "id": "t_20261223_c6",
       "title": "Regalo Emma: organizzarlo con Claude",
       "tag": "personale",
-      "date": "2026-12-23",
-      "block": "22:30",
-      "eventId": "pf0rql30ha07119n35i9g059lc",
+      "date": "2026-12-24",
+      "block": "10:00",
+      "eventId": "svd7m4i5810ck4i6scn8nrse60",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
-      "note": "se salta, domani"
+      "note": "se salta, domani",
+      "slips": 1
     },
     {
       "id": "t_20261223_c7",
@@ -905,6 +907,20 @@
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
       "note": ""
+    },
+    {
+      "id": "t_20261224_n1",
+      "title": "Studio (CAM Study): recupero extra",
+      "tag": "personale",
+      "date": "2026-12-25",
+      "block": "15:30",
+      "eventId": "q6i3hgt2hkm2a4vgndhravuh5o",
+      "cal": "camlendar",
+      "done": false,
+      "doneAt": null,
+      "createdAt": "2026-12-24T01:55:00+01:00",
+      "by": "claude",
+      "note": "blocco in più per lo studio saltato il 23/12"
     }
   ]
 }
