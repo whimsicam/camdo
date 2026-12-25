@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:55:57+01:00",
+  "updated": "2026-12-25T01:56:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -331,31 +331,31 @@
       "id": "t_20261206_42",
       "title": "Cam's eleven (poker): le basi",
       "tag": "personale",
-      "date": "2026-12-24",
-      "block": "16:00",
-      "eventId": "h0u2j1nbc5nmji3qgq7fsr8t2o",
+      "date": "2026-12-26",
+      "block": "19:45",
+      "eventId": "f3ljtu282jnecjvsc5iopbul10",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 9
+      "slips": 10
     },
     {
       "id": "t_20261207_41",
       "title": "Studio (CAM Study): recupero 1/2",
       "tag": "personale",
-      "date": "2026-12-24",
-      "block": "14:00",
-      "eventId": "e5e4e9ldgmmbmve889ugmdb0mc",
+      "date": "2026-12-25",
+      "block": "17:45",
+      "eventId": "n180h5frbd8eumvgnmb5imqitk",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-04T18:16:41+01:00",
       "by": "claude",
       "note": "⚠ slittata 3 volte: decidere con CAM se spezzarla o toglierla",
-      "slips": 7
+      "slips": 8
     },
     {
       "id": "t_20261207_43",
@@ -825,16 +825,16 @@
       "id": "t_20261223_c4",
       "title": "Studio (CAM Study): recupero 2/2",
       "tag": "personale",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "block": "17:15",
-      "eventId": "8mfr13lnsu9e4pdklqnjs2r4gs",
+      "eventId": "crct949onh53r9h9iv9hoqeq3k",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
       "note": "",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261223_c5",
@@ -855,16 +855,16 @@
       "id": "t_20261223_c6",
       "title": "Regalo Emma: organizzarlo con Claude",
       "tag": "personale",
-      "date": "2026-12-24",
-      "block": "10:00",
-      "eventId": "svd7m4i5810ck4i6scn8nrse60",
+      "date": "2026-12-25",
+      "block": "11:30",
+      "eventId": "l3r1s3hna4nosn7mh9e1uo5q9g",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
       "note": "se salta, domani",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261223_c7",
@@ -884,15 +884,16 @@
       "id": "t_20261223_c8",
       "title": "Impacchettare il regalo di Manu",
       "tag": "personale",
-      "date": "2026-12-24",
-      "block": "15:30",
-      "eventId": "o8b6jfv2gbhcn3stfmh60cd9dc",
+      "date": "2026-12-25",
+      "block": "12:15",
+      "eventId": "l2jpkqbl26l6ba356mtrpjira8",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
-      "note": "15 min"
+      "note": "15 min",
+      "slips": 1
     },
     {
       "id": "t_20261223_c9",

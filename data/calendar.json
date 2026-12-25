@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-25T01:00:06+01:00",
+  "updated": "2026-12-25T01:56:00+01:00",
   "days": {
     "2026-12-25": [
       {
         "start": "10:00",
         "end": "11:30",
         "title": "Studio (CAM Study)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "11:30",
+        "end": "12:15",
+        "title": "Regalo Emma: organizzarlo con Claude",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:15",
+        "end": "12:30",
+        "title": "Impacchettare il regalo di Manu",
         "cal": "camlendar"
       },
       {
@@ -27,6 +39,12 @@
         "cal": "camlendar"
       },
       {
+        "start": "17:45",
+        "end": "19:15",
+        "title": "Studio (CAM Study): recupero 1/2",
+        "cal": "camlendar"
+      },
+      {
         "start": "21:00",
         "end": "21:30",
         "title": "Lettura (30 min)",
@@ -44,6 +62,18 @@
         "start": "15:00",
         "end": "17:00",
         "title": "Studio (CAM Study): IFRS e qualità degli utili",
+        "cal": "camlendar"
+      },
+      {
+        "start": "17:15",
+        "end": "18:15",
+        "title": "Studio (CAM Study): recupero 2/2",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:45",
+        "end": "20:45",
+        "title": "Cam's eleven (poker): le basi",
         "cal": "camlendar"
       },
       {
