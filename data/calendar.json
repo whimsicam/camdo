@@ -1,62 +1,6 @@
 {
-  "updated": "2026-12-24T01:55:00+01:00",
+  "updated": "2026-12-25T01:00:06+01:00",
   "days": {
-    "2026-12-24": [
-      {
-        "start": "10:00",
-        "end": "10:45",
-        "title": "Regalo Emma: organizzarlo con Claude",
-        "cal": "camlendar"
-      },
-      {
-        "start": "11:00",
-        "end": "12:00",
-        "title": "Visita medica rinnovo patente",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:00",
-        "end": "12:30",
-        "title": "Vertical: vedere il regalo di papi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:30",
-        "end": "13:30",
-        "title": "Spesa per la vigilia",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "15:30",
-        "title": "Studio (CAM Study): recupero 1/2",
-        "cal": "camlendar"
-      },
-      {
-        "start": "15:30",
-        "end": "15:45",
-        "title": "Impacchettare il regalo di Manu",
-        "cal": "camlendar"
-      },
-      {
-        "start": "16:00",
-        "end": "17:00",
-        "title": "Cam's eleven (poker): le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:15",
-        "end": "18:15",
-        "title": "Studio (CAM Study): recupero 2/2",
-        "cal": "camlendar"
-      },
-      {
-        "start": "19:30",
-        "end": "21:00",
-        "title": "Cucinare per la vigilia",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-25": [
       {
         "start": "10:00",
@@ -190,6 +134,14 @@
       },
       {
         "start": "13:00",
+        "end": "24:00",
+        "title": "Capodanno",
+        "cal": "camlendar"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "start": "00:00",
         "end": "24:00",
         "title": "Capodanno",
         "cal": "camlendar"
