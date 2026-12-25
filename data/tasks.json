@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:56:00+01:00",
+  "updated": "2026-12-25T21:10:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -447,7 +447,7 @@
       "title": "Lettura (30 min)",
       "tag": "personale",
       "date": "2026-12-25",
-      "block": "21:00",
+      "block": "23:30",
       "eventId": "44dbajve8hmqis8u37cfb6kq9c",
       "cal": "camlendar",
       "done": false,
@@ -855,8 +855,8 @@
       "id": "t_20261223_c6",
       "title": "Regalo Emma: organizzarlo con Claude",
       "tag": "personale",
-      "date": "2026-12-25",
-      "block": "11:30",
+      "date": "2026-12-26",
+      "block": "14:00",
       "eventId": "l3r1s3hna4nosn7mh9e1uo5q9g",
       "cal": "camlendar",
       "done": false,
@@ -864,7 +864,7 @@
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
       "note": "se salta, domani",
-      "slips": 2
+      "slips": 3
     },
     {
       "id": "t_20261223_c7",
@@ -884,8 +884,8 @@
       "id": "t_20261223_c8",
       "title": "Impacchettare il regalo di Manu",
       "tag": "personale",
-      "date": "2026-12-25",
-      "block": "12:15",
+      "date": "2026-12-26",
+      "block": "12:00",
       "eventId": "l2jpkqbl26l6ba356mtrpjira8",
       "cal": "camlendar",
       "done": false,
@@ -893,7 +893,7 @@
       "createdAt": "2026-12-23T13:50:00+01:00",
       "by": "claude",
       "note": "15 min",
-      "slips": 1
+      "slips": 2
     },
     {
       "id": "t_20261223_c9",
