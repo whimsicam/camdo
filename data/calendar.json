@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-27T01:56:00+01:00",
+  "updated": "2026-12-28T01:50:45+01:00",
   "days": {
-    "2026-12-27": [
-      {
-        "start": "10:00",
-        "end": "12:00",
-        "title": "Studio (CAM Study): EV e multipli",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:00",
-        "end": "12:10",
-        "title": "Rinnovo abbonamento ATM",
-        "cal": "camlendar"
-      },
-      {
-        "start": "14:00",
-        "end": "14:45",
-        "title": "Regalo Emma: organizzarlo con Claude",
-        "cal": "camlendar"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00",
-        "title": "Studio (CAM Study): diluizione ed eventi su EV",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:15",
-        "end": "18:45",
-        "title": "Studio (CAM Study)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "18:45",
-        "end": "19:45",
-        "title": "Cam's eleven (poker): le basi",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:00",
-        "end": "20:30",
-        "title": "Lettura (30 min)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:00",
-        "end": "21:45",
-        "title": "Guardare e aggiustare il decoder TV",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-28": [
       {
         "start": "10:00",
@@ -192,6 +142,20 @@
         "start": "10:00",
         "end": "10:20",
         "title": "Aggiornamento CAM Cash",
+        "cal": "camlendar"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "start": "00:00",
+        "end": "20:00",
+        "title": "Capodanno",
+        "cal": "camlendar"
+      },
+      {
+        "start": "20:30",
+        "end": "22:00",
+        "title": "Studio (CAM Study): recupero extra 2",
         "cal": "camlendar"
       }
     ]
