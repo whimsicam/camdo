@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-28T01:54:59+01:00",
+  "updated": "2026-12-29T01:56:00+01:00",
   "days": {
-    "2026-12-28": [
-      {
-        "start": "10:00",
-        "end": "12:00",
-        "title": "Studio (CAM Study): DCF e WACC",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:00",
-        "end": "15:00",
-        "title": "Studio (CAM Study): i tre prospetti",
-        "cal": "camlendar"
-      },
-      {
-        "start": "15:00",
-        "end": "17:00",
-        "title": "Studio (CAM Study): valore terminale e reverse DCF",
-        "cal": "camlendar"
-      },
-      {
-        "start": "17:15",
-        "end": "18:45",
-        "title": "Studio (CAM Study): recupero extra",
-        "cal": "camlendar"
-      },
-      {
-        "start": "19:00",
-        "end": "20:00",
-        "title": "Studio (CAM Study): recupero 2/2",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:00",
-        "end": "20:30",
-        "title": "Regalo Emma: organizzarlo con Claude",
-        "cal": "camlendar"
-      },
-      {
-        "start": "20:30",
-        "end": "21:30",
-        "title": "Cam's eleven (poker): pratica",
-        "cal": "camlendar"
-      },
-      {
-        "start": "21:30",
-        "end": "22:00",
-        "title": "Guardare e aggiustare il decoder TV",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-29": [
       {
         "start": "09:30",
@@ -62,6 +12,12 @@
         "start": "10:00",
         "end": "12:00",
         "title": "Studio (CAM Study): ripasso dei punti deboli",
+        "cal": "camlendar"
+      },
+      {
+        "start": "12:00",
+        "end": "12:30",
+        "title": "Regalo Emma: organizzarlo con Claude",
         "cal": "camlendar"
       },
       {
@@ -98,6 +54,12 @@
         "start": "21:00",
         "end": "21:30",
         "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:30",
+        "end": "22:00",
+        "title": "Guardare e aggiustare il decoder TV",
         "cal": "camlendar"
       }
     ],
@@ -180,6 +142,26 @@
         "start": "20:30",
         "end": "22:00",
         "title": "Studio (CAM Study): recupero extra 2",
+        "cal": "camlendar"
+      }
+    ],
+    "2027-01-04": [
+      {
+        "start": "18:00",
+        "end": "19:00",
+        "title": "Studio (CAM Study): recupero extra 3",
+        "cal": "camlendar"
+      },
+      {
+        "start": "19:00",
+        "end": "20:00",
+        "title": "Studio (CAM Study): recupero 2/2",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:45",
+        "end": "22:45",
+        "title": "Cam's eleven (poker): le basi",
         "cal": "camlendar"
       }
     ]
