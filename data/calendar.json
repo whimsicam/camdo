@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T01:19:20+01:00",
+  "updated": "2026-12-30T01:56:00+01:00",
   "days": {
     "2026-12-30": [
+      {
+        "start": "08:30",
+        "end": "08:45",
+        "title": "Chiamare Comune: carta d'identità pronta?",
+        "cal": "camlendar"
+      },
       {
         "start": "09:00",
         "end": "09:45",
@@ -77,6 +83,12 @@
         "cal": "camlendar"
       },
       {
+        "start": "20:00",
+        "end": "20:30",
+        "title": "Lettura (30 min)",
+        "cal": "camlendar"
+      },
+      {
         "start": "20:30",
         "end": "22:00",
         "title": "Studio (CAM Study): recupero extra 2",
@@ -101,6 +113,12 @@
         "end": "22:45",
         "title": "Cam's eleven (poker): le basi",
         "cal": "camlendar"
+      },
+      {
+        "start": "22:45",
+        "end": "23:15",
+        "title": "Regalo Emma: organizzarlo con Claude",
+        "cal": "camlendar"
       }
     ],
     "2027-01-05": [
@@ -120,6 +138,12 @@
         "start": "21:45",
         "end": "22:45",
         "title": "Cam's eleven (poker): pratica",
+        "cal": "camlendar"
+      },
+      {
+        "start": "22:45",
+        "end": "23:15",
+        "title": "Guardare e aggiustare il decoder TV",
         "cal": "camlendar"
       }
     ]
