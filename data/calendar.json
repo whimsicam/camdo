@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-30T01:56:00+01:00",
+  "updated": "2026-12-31T01:55:00+01:00",
   "days": {
-    "2026-12-30": [
-      {
-        "start": "08:30",
-        "end": "08:45",
-        "title": "Chiamare Comune: carta d'identità pronta?",
-        "cal": "camlendar"
-      },
-      {
-        "start": "09:00",
-        "end": "09:45",
-        "title": "Ritirare carta d'identità",
-        "cal": "camlendar"
-      },
-      {
-        "start": "12:00",
-        "end": "13:00",
-        "title": "Mi passano a prendere (orario da confermare)",
-        "cal": "camlendar"
-      },
-      {
-        "start": "13:00",
-        "end": "24:00",
-        "title": "Capodanno",
-        "cal": "camlendar"
-      }
-    ],
     "2026-12-31": [
       {
         "start": "00:00",
@@ -144,6 +118,20 @@
         "start": "22:45",
         "end": "23:15",
         "title": "Guardare e aggiustare il decoder TV",
+        "cal": "camlendar"
+      }
+    ],
+    "2027-01-06": [
+      {
+        "start": "18:00",
+        "end": "20:00",
+        "title": "Studio (CAM Study): i tre prospetti",
+        "cal": "camlendar"
+      },
+      {
+        "start": "21:45",
+        "end": "23:15",
+        "title": "Studio (CAM Study): recupero extra",
         "cal": "camlendar"
       }
     ]

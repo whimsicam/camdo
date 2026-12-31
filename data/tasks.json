@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:56:00+01:00",
+  "updated": "2026-12-31T01:55:00+01:00",
   "tasks": [
     {
       "id": "t_20261130_01",
@@ -547,30 +547,29 @@
       "id": "t_20261221_c1",
       "title": "Chiamare Comune Rivarolo: carta d'identità pronta?",
       "tag": "personale",
-      "date": "2026-12-30",
-      "block": "08:30",
-      "eventId": "hc6m8ciana175ir7n2vmfcgagg",
+      "date": "2027-01-08",
+      "block": "11:30",
+      "eventId": "054468n2e65el5kc3627p2vlao",
       "cal": "camlendar",
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-21T14:15:00+01:00",
       "by": "claude",
-      "note": "per ritirarla il 30 mattina",
-      "slips": 1
+      "note": "chiedere se è pronta e quando/come ritirarla",
+      "slips": 2
     },
     {
       "id": "t_20261221_c2",
       "title": "Ritirare carta d'identità",
       "tag": "personale",
-      "date": "2026-12-30",
-      "block": "09:00",
-      "eventId": "gpc9cs8nfdu794th6cj1n8qvs0",
-      "cal": "camlendar",
+      "date": null,
+      "block": null,
       "done": false,
       "doneAt": null,
       "createdAt": "2026-12-21T14:15:00+01:00",
       "by": "claude",
-      "note": "Comune di Rivarolo, al mattino prima di partire"
+      "note": "Comune di Rivarolo: alla prossima volta che sei a Rivarolo (nessuna visita in calendario)",
+      "slips": 1
     },
     {
       "id": "t_20261221_c3",
